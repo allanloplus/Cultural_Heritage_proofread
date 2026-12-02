@@ -48,5 +48,17 @@
   "new": 33,
   "resolved": 6,
   "overdue": 0
+ },
+ {
+  "date": "2026-12-03",
+  "level": "monthly",
+  "total": 79,
+  "high": 3,
+  "medium": 9,
+  "low": 6,
+  "info": 61,
+  "new": 9,
+  "resolved": 1,
+  "overdue": 0
  }
 ]
