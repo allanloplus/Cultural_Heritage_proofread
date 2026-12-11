@@ -149,6 +149,19 @@ main { max-width: 1120px; margin: 0 auto; padding: 0 var(--g) 40px; }
 .empty { text-align: center; padding: 26px 10px; color: var(--muted); background: var(--card); border: 1px dashed var(--line); border-radius: var(--r); }
 .empty img { width: 96px; display: block; margin: 0 auto 6px; }
 
+.fixes { display: grid; gap: 12px; }
+.fix { background: var(--card); border: 1px solid var(--line); border-left: 6px solid var(--teal); border-radius: var(--r); padding: 14px 16px; box-shadow: var(--shadow); }
+.fix h3 { font-size: 1.15rem; display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: baseline; }
+.fix h3 time { font: 700 .88rem var(--f-body); color: var(--teal); }
+.fix h3 small { font: 400 .8rem var(--f-body); color: var(--muted); }
+.fix p { margin: 6px 0; color: var(--muted); font-size: .93rem; }
+.fix .ba { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: .86rem; margin: 8px 0; }
+.fix .ba .arrow { color: var(--muted); }
+.fix ul { margin: 6px 0; padding-left: 1.2em; font-size: .93rem; }
+.fix .prs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; font-size: .8rem; }
+.fix .prs a { border: 1px solid var(--line); border-radius: 999px; padding: 1px 9px; text-decoration: none; background: var(--paper); }
+.fix .fnote { font-size: .84rem; }
+.fix details summary { cursor: pointer; color: var(--teal); font-size: .9rem; }
 .tbl-wrap { overflow-x: auto; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--shadow); }
 .tbl { border-collapse: collapse; width: 100%; font-size: .92rem; }
 .tbl th, .tbl td { padding: 7px 10px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }

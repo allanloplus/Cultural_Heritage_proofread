@@ -1,0 +1,151 @@
+[
+ {
+  "id": "2026-12-11",
+  "date": "2026-12-11",
+  "title": "新增 4 處新登錄文資與 1 項無形文資，開放時間與名稱依官方",
+  "by": "Allan 指示，Claude 執行",
+  "summary": "11/30 到 12/07 的健檢陸續列出 24 項，主因是官方在網站建置後新公告登錄的文資，以及開放時間、名稱、代表圖的異動。修正當天官方又多一處新登錄，一併處理。",
+  "before": {
+   "high": 3,
+   "medium": 15,
+   "low": 6
+  },
+  "after": null,
+  "items": [
+   "新增有形文資 4 處：桃園楊氏家廟、新屋下麥屋（桃園市）、青田街11巷3號（臺北市）、湖口車站宿舍群（新竹縣），全臺 3,032 → 3,036 處",
+   "新增無形文資：臺東縣「Mabcik-雅美族 Tao 貝灰文化」（2026-11-05 登錄），全臺 625 → 626 項",
+   "開放時間依官方 4 處：原新埔照門派出所改為待修復暫不開放；原東勢公學校宿舍、大南劉家祖厝、石岡消防值班臺暨宿舍官方已不列開放時間",
+   "名稱依官方：原臺中警察署廳舍（2026-12-04 公告更名）、水林蕃薯寮媽元宵夜巡",
+   "屏東縣 6 處官方代表圖改成新網址；赤嵌樓所有權依官方改為公有",
+   "姊妹站重建同步：文資達人訪查、鐵道、鄉鎮卡、海拔版、地圖集",
+   "健檢規則：對方明確拒絕自動檢查（401、403、429）的連結只列為需人工確認，不再升級成失效",
+   "報告網頁新增「修正紀錄」區塊，並把「每次修正都要記一筆」寫進給 Claude 的固定指示（CLAUDE.md）"
+  ],
+  "prs": [
+   {
+    "repo": "Cultural_Heritage2",
+    "number": 19,
+    "url": "https://github.com/allanloplus/Cultural_Heritage2/pull/19"
+   },
+   {
+    "repo": "Cultural_Heritage",
+    "number": 43,
+    "url": "https://github.com/allanloplus/Cultural_Heritage/pull/43"
+   },
+   {
+    "repo": "Cultural_Heritage_Master",
+    "number": 14,
+    "url": "https://github.com/allanloplus/Cultural_Heritage_Master/pull/14"
+   },
+   {
+    "repo": "Cultural_Rail",
+    "number": 8,
+    "url": "https://github.com/allanloplus/Cultural_Rail/pull/8"
+   },
+   {
+    "repo": "Cultural_Town",
+    "number": 5,
+    "url": "https://github.com/allanloplus/Cultural_Town/pull/5"
+   },
+   {
+    "repo": "Cultural_Ascent",
+    "number": 7,
+    "url": "https://github.com/allanloplus/Cultural_Ascent/pull/7"
+   }
+  ],
+  "notes": [
+   "4 處新文資的內容只依文資局開放資料撰寫，目前沒有授權清楚的照片；青田街11巷3號的興建年代官方只寫昭和時期，網站標為 1930 年代",
+   "文資地圖集的風險圖層：4 處新文資的斷層、土石流、崩塌、淹水潛勢尚未計算（農業部圖資下載站當時無法連線），暫列為無資料；其餘沿用 11/15 的結果",
+   "兩個連結連續多次連不上（勝利新村創意生活園區網站、桃園市協拍相關網站），都在官方開放時間文字裡，未能確認是否真的失效，請用瀏覽器確認",
+   "員林郡官舍、赤嵌樓、建國啤酒廠的新公告在開放資料沒有說明或只涉及地號，逐欄比對後介紹內容不需修改",
+   "新聞線索 80 則沒有逐則閱讀"
+  ]
+ },
+ {
+  "id": "2026-11-22",
+  "date": "2026-11-22",
+  "title": "第一次健檢後的全面修正",
+  "by": "Allan 指示，Claude 執行",
+  "summary": "第一次健檢列出 91 項待處理。逐筆查證後，約 40 項是檢測方法造成的誤報（官方對同一處文資有縣市登錄與國家指定兩筆紀錄），其餘依官方資料修正。",
+  "before": {
+   "high": 2,
+   "medium": 59,
+   "low": 30
+  },
+  "after": {
+   "high": 0,
+   "medium": 0,
+   "low": 0
+  },
+  "items": [
+   "新增無形文資：臺東縣「阿美族樹皮布工藝」（2026-11-03 登錄），全臺無形文資 624 → 625 項",
+   "開放時間改依官方最新資料 8 處（新竹市消防博物館、頭汴坑警察官吏派出所、花蓮檢察長宿舍等）",
+   "移除開放時間欄的個人手機 5 處，改為「請見國家文化資產網官方頁」",
+   "補上 6 張照片的作者標示；更新 15 張官方代表圖；所有權依官方 3 處；2 個搬家的連結改成新網址",
+   "依 2026 年 11 月報導更新開放資訊 3 處：復興鐵橋、鹿港文武廟、南庄田美永和宮",
+   "五個姊妹站重建資料同步",
+   "健檢規則：辨識官方的重複紀錄、異體字與合併的保存者；11 筆例外各寫明原因",
+   "主網站頁尾加上「文資網站健檢室」連結"
+  ],
+  "prs": [
+   {
+    "repo": "Cultural_Heritage2",
+    "number": 18,
+    "url": "https://github.com/allanloplus/Cultural_Heritage2/pull/18"
+   },
+   {
+    "repo": "Cultural_Heritage",
+    "number": 41,
+    "url": "https://github.com/allanloplus/Cultural_Heritage/pull/41"
+   },
+   {
+    "repo": "Cultural_Heritage",
+    "number": 42,
+    "url": "https://github.com/allanloplus/Cultural_Heritage/pull/42"
+   },
+   {
+    "repo": "Cultural_Heritage_Master",
+    "number": 13,
+    "url": "https://github.com/allanloplus/Cultural_Heritage_Master/pull/13"
+   },
+   {
+    "repo": "Cultural_Atlas",
+    "number": 14,
+    "url": "https://github.com/allanloplus/Cultural_Atlas/pull/14"
+   },
+   {
+    "repo": "Cultural_Town",
+    "number": 4,
+    "url": "https://github.com/allanloplus/Cultural_Town/pull/4"
+   },
+   {
+    "repo": "Cultural_Rail",
+    "number": 7,
+    "url": "https://github.com/allanloplus/Cultural_Rail/pull/7"
+   },
+   {
+    "repo": "Cultural_Ascent",
+    "number": 6,
+    "url": "https://github.com/allanloplus/Cultural_Ascent/pull/6"
+   },
+   {
+    "repo": "Cultural_Heritage_proofread",
+    "number": 1,
+    "url": "https://github.com/allanloplus/Cultural_Heritage_proofread/pull/1"
+   },
+   {
+    "repo": "Cultural_Heritage_proofread",
+    "number": 2,
+    "url": "https://github.com/allanloplus/Cultural_Heritage_proofread/pull/2"
+   },
+   {
+    "repo": "Cultural_Heritage_proofread",
+    "number": 3,
+    "url": "https://github.com/allanloplus/Cultural_Heritage_proofread/pull/3"
+   }
+  ],
+  "notes": [
+   "3 張照片的作者是依上傳紀錄推定；八通關古道 11/11 的公告未附說明，只確認其他欄位沒有變動"
+  ]
+ }
+]

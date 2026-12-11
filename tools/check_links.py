@@ -354,11 +354,15 @@ def run(ctx):
         elif st["s"] == "redirect":
             emit("LNK-REDIRECT", "low", u, "連結已搬家：" + _short(u), "新網址：" + st.get("final", ""))
         elif st["s"] == "unsure":
-            if st.get("f", 0) >= L["fails_before_broken"] + 1:
+            blocked = st.get("c") in (401, 403, 429)  # 對方明確拒絕自動檢查：網頁多半還在，不升級成「失效」
+            if st.get("f", 0) >= L["fails_before_broken"] + 1 and not blocked:
                 emit("LNK-BROKEN", "medium", u, "連結連續 %d 次連不上：%s" % (st["f"], _short(u)), "最近一次：%s。可能是對方擋掉自動檢查，請用瀏覽器打開確認。" % st.get("n", ""))
             else:
                 stats["unverified"] += 1
-                emit("LNK-UNSURE", "info", u, "連結本次未能確認：" + _short(u), "%s。可能只是對方暫時忙碌或擋掉自動檢查；連續 %d 次才會列為失效。" % (st.get("n", ""), L["fails_before_broken"] + 1))
+                if blocked:
+                    emit("LNK-UNSURE", "info", u, "對方擋自動檢查，需人工確認：" + _short(u), "%s。這類回應代表網站拒絕自動程式，不代表網頁不存在；請偶爾用瀏覽器打開確認。" % st.get("n", ""))
+                else:
+                    emit("LNK-UNSURE", "info", u, "連結本次未能確認：" + _short(u), "%s。可能只是對方暫時忙碌；連續 %d 次才會列為失效。" % (st.get("n", ""), L["fails_before_broken"] + 1))
     # 清掉已不在網站上的網址
     for u in [u for u in state if u not in occ]:
         del state[u]

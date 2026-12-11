@@ -8,7 +8,7 @@
 
 ## 檢測什麼
 
-重點是兩個文資知識網站（[Cultural_Heritage](https://github.com/allanloplus/Cultural_Heritage)、[Cultural_Heritage2](https://github.com/allanloplus/Cultural_Heritage2)，22 個縣市、3,032 處有形文化資產、624 項無形文化資產、559 件古物），五個姊妹站一併檢查上線狀態與資料是否同步。
+重點是兩個文資知識網站（[Cultural_Heritage](https://github.com/allanloplus/Cultural_Heritage)、[Cultural_Heritage2](https://github.com/allanloplus/Cultural_Heritage2)，22 個縣市、3,036 處有形文化資產、626 項無形文化資產、559 件古物），五個姊妹站一併檢查上線狀態與資料是否同步。
 
 | 類別 | 找什麼 | 怎麼確認 |
 |---|---|---|
@@ -83,7 +83,8 @@ python3 -m http.server 8000                       # 本機看報告網頁：http
 | `config/rules.json` | 規則：處理期限、各等級的檢測範圍、略過的網域、新聞關鍵字 |
 | `config/checks.json` | 檢測項目目錄：每個項目的名稱、建議、更新步驟（報告網頁與手冊共用） |
 | `config/ignore.json` | 例外清單（不需處理的發現，含原因與到期日） |
-| `reports/` | 最新報告（`latest.*`）與歷次報告（`history/`） |
+| `reports/` | 最新報告（`latest.*`）、歷次報告（`history/`）、修正紀錄（`fixes.json`） |
+| `CLAUDE.md` | 給 Claude 工作階段的固定指示（例如每次修正都要寫進修正紀錄） |
 | `state/` | 跨次檢測的追蹤狀態（首次發現日、官方公告基準、連結連續失敗次數、事件） |
 | `docs/` | 管理機制、更新方法手冊、請 Claude 協助的提示詞 |
 
