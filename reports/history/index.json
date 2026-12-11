@@ -83,6 +83,20 @@
   "info": 96,
   "new": 21,
   "resolved": 24,
-  "overdue": 0
+  "overdue": 0,
+  "run": "first"
+ },
+ {
+  "date": "2026-12-11",
+  "level": "weekly",
+  "total": 110,
+  "high": 0,
+  "medium": 2,
+  "low": 0,
+  "info": 108,
+  "new": 12,
+  "resolved": 0,
+  "overdue": 0,
+  "run": "last"
  }
 ]
