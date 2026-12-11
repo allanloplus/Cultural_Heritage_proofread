@@ -10,7 +10,11 @@
    "medium": 15,
    "low": 6
   },
-  "after": null,
+  "after": {
+   "high": 0,
+   "medium": 2,
+   "low": 0
+  },
   "items": [
    "新增有形文資 4 處：桃園楊氏家廟、新屋下麥屋（桃園市）、青田街11巷3號（臺北市）、湖口車站宿舍群（新竹縣），全臺 3,032 → 3,036 處",
    "新增無形文資：臺東縣「Mabcik-雅美族 Tao 貝灰文化」（2026-11-05 登錄），全臺 625 → 626 項",
@@ -51,9 +55,20 @@
     "repo": "Cultural_Ascent",
     "number": 7,
     "url": "https://github.com/allanloplus/Cultural_Ascent/pull/7"
+   },
+   {
+    "repo": "Cultural_Atlas",
+    "number": 15,
+    "url": "https://github.com/allanloplus/Cultural_Atlas/pull/15"
+   },
+   {
+    "repo": "Cultural_Heritage_proofread",
+    "number": 6,
+    "url": "https://github.com/allanloplus/Cultural_Heritage_proofread/pull/6"
    }
   ],
   "notes": [
+   "修正後仍有 2 項中優先度：就是下面那兩個連不上的連結，需要用瀏覽器確認",
    "4 處新文資的內容只依文資局開放資料撰寫，目前沒有授權清楚的照片；青田街11巷3號的興建年代官方只寫昭和時期，網站標為 1930 年代",
    "文資地圖集的風險圖層：4 處新文資的斷層、土石流、崩塌、淹水潛勢尚未計算（農業部圖資下載站當時無法連線），暫列為無資料；其餘沿用 11/15 的結果",
    "兩個連結連續多次連不上（勝利新村創意生活園區網站、桃園市協拍相關網站），都在官方開放時間文字裡，未能確認是否真的失效，請用瀏覽器確認",
