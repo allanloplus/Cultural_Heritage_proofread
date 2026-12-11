@@ -27,7 +27,8 @@
 
   fetch("reports/latest.json", { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function (d) { R = d; return fetch("reports/history/index.json", { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }); })
-    .then(function (h) { render(h); })
+    .then(function (h) { render(h); return fetch("reports/fixes.json", { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }); })
+    .then(function (fx) { fixes(fx); })
     .catch(function () {
       $("bubbleText").textContent = "還沒有健檢報告。請先執行 python3 tools/run.py，或到 GitHub 的 Actions 手動啟動「文資網站健檢」。";
     });
@@ -120,6 +121,25 @@
       R.resolved.forEach(function (f) { $("resolvedList").appendChild(el("li", { text: f.title + "（首次發現 " + f.first + "）" })); });
     }
     cityTable(); checkCards(); slaTable();
+  }
+  /* ---------- 修正紀錄（reports/fixes.json，最新的在最上面） ---------- */
+  function fixes(F) {
+    var box = $("fixList");
+    F = (F || []).slice().sort(function (a, b) { return a.date < b.date ? 1 : -1; });
+    if (!F.length) { box.appendChild(el("div", { class: "empty" }, [el("p", { text: "還沒有修正紀錄。" })])); return; }
+    function chips(c) { return ["high", "medium", "low"].map(function (s) { return el("span", { class: "n " + s + (c[s] ? "" : " zero"), text: SEV[s] + " " + (c[s] || 0) }); }); }
+    F.forEach(function (f, i) {
+      var list = el("ul", {}, (f.items || []).map(function (t) { return el("li", { text: t }); }));
+      var kids = [el("h3", {}, [el("time", { text: f.date.replace(/-/g, "／") }), el("span", { text: f.title }), f.by ? el("small", { text: f.by }) : null]),
+        f.summary ? el("p", { text: f.summary }) : null];
+      if (f.before) kids.push(el("div", { class: "ba" }, [el("span", { text: "修正前" })].concat(chips(f.before), f.after ? [el("span", { class: "arrow", text: "→ 修正後" })].concat(chips(f.after)) : [])));
+      kids.push(i === 0 ? list : el("details", {}, [el("summary", { text: "修正內容（" + (f.items || []).length + " 項）" }), list]));
+      (f.notes || []).forEach(function (t) { kids.push(el("p", { class: "fnote", text: "備註：" + t })); });
+      if ((f.prs || []).length) kids.push(el("div", { class: "prs" }, f.prs.map(function (p) {
+        return el("a", { href: safeUrl(p.url), target: "_blank", rel: "noopener", text: p.repo.replace("Cultural_", "") + " #" + p.number });
+      })));
+      box.appendChild(el("article", { class: "fix" }, kids));
+    });
   }
   function fill(sel, all, opts) {
     sel.appendChild(el("option", { value: "", text: all }));

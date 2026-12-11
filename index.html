@@ -11,13 +11,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="assets/css/app.css?v=20261122a">
+<link rel="stylesheet" href="assets/css/app.css?v=20261211a">
 </head>
 <body>
 <header class="top">
   <a class="brand" href="#top"><img src="assets/characters/arale-explain.webp" alt="" width="34" height="34"><span>文資網站健檢室</span></a>
   <nav class="nav" aria-label="頁面段落">
-    <a href="#summary">摘要</a><a href="#todo">待辦清單</a><a href="#cities">各縣市</a><a href="#checks">檢測項目</a><a href="#method">管理機制</a>
+    <a href="#summary">摘要</a><a href="#todo">待辦清單</a><a href="#fixes">修正紀錄</a><a href="#cities">各縣市</a><a href="#checks">檢測項目</a><a href="#method">管理機制</a>
   </nav>
   <a class="home" href="https://cultural.123hi.org/">文資知識網站 ↗</a>
 </header>
@@ -85,6 +85,14 @@
     <details class="fold" id="resolvedBox" hidden><summary></summary><ul id="resolvedList"></ul></details>
   </section>
 
+  <section id="fixes" class="sec">
+    <div class="sec-head">
+      <h2>修正紀錄</h2>
+      <div class="tip"><img src="assets/characters/allan-wink.webp" alt="" width="56" height="56"><p><b>Allan</b>每次依健檢結果修正網站，都在這裡記一筆：改了什麼、修正前後各有幾項、對應哪些 PR。查得到來龍去脈，才算真的處理完。</p></div>
+    </div>
+    <div id="fixList" class="fixes"></div>
+  </section>
+
   <section id="cities" class="sec">
     <div class="sec-head">
       <h2>各縣市</h2>
@@ -136,6 +144,6 @@
   <p>規劃設計：Allan Lo　<a href="https://www.123hi.org">www.123hi.org</a>　｜　檢測只讀取公開資料；新聞線索僅列標題與連結。</p>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="assets/js/app.js?v=20261122c"></script>
+<script src="assets/js/app.js?v=20261211a"></script>
 </body>
 </html>
