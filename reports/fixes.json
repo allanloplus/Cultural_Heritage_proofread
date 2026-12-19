@@ -18,7 +18,8 @@
    "依官方更名：交通部台鐵管理局花蓮管理處 → 鐵道部花蓮港出張所（12/17 公告），介紹同步改寫",
    "臺中刑務所演武場開放時間依官方；七海寓所座標依官方更新；沙美基督長老教會教堂代表圖更新",
    "姊妹站重建同步：文資達人訪查、鐵道、鄉鎮卡、海拔版、地圖集；地圖集的斷層、土石流、崩塌重算",
-   "例外清單加入 2 筆：花蓮管理處的更名公告、七海寓所的土地範圍公告"
+   "例外清單加入 2 筆：花蓮管理處的更名公告、七海寓所的土地範圍公告",
+   "補上入口頁南投縣卡片的無形文資數量（29 項）；3 件新古物列為已處理的例外"
   ],
   "prs": [
    {
@@ -55,6 +56,16 @@
     "repo": "Cultural_Atlas",
     "number": 16,
     "url": "https://github.com/allanloplus/Cultural_Atlas/pull/16"
+   },
+   {
+    "repo": "Cultural_Heritage",
+    "number": 45,
+    "url": "https://github.com/allanloplus/Cultural_Heritage/pull/45"
+   },
+   {
+    "repo": "Cultural_Heritage_proofread",
+    "number": 12,
+    "url": "https://github.com/allanloplus/Cultural_Heritage_proofread/pull/12"
    }
   ],
   "notes": [
