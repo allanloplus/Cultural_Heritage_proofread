@@ -110,5 +110,17 @@
   "new": 1085,
   "resolved": 5,
   "overdue": 0
+ },
+ {
+  "date": "2026-12-19",
+  "level": "weekly",
+  "total": 148,
+  "high": 2,
+  "medium": 7,
+  "low": 5,
+  "info": 134,
+  "new": 26,
+  "resolved": 1071,
+  "overdue": 0
  }
 ]
