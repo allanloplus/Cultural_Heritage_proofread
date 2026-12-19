@@ -127,13 +127,13 @@
  {
   "date": "2026-12-19",
   "level": "weekly",
-  "total": 142,
+  "total": 137,
   "high": 0,
   "medium": 2,
-  "low": 4,
-  "info": 136,
-  "new": 3,
-  "resolved": 10,
+  "low": 0,
+  "info": 135,
+  "new": 0,
+  "resolved": 2,
   "overdue": 0,
   "run": "last"
  }

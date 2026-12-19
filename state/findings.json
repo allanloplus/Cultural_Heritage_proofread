@@ -159,21 +159,6 @@
 "group": "official",
 "first": "2026-11-22"
 },
-"7c18c64a26e4": {
-"key": "7c18c64a26e4",
-"dsha": "a58d9e78",
-"check": "INT-COUNT",
-"sev": "low",
-"site": "ch1",
-"city": "nantou-county",
-"item": "",
-"name": "",
-"title": "入口頁寫 南投縣 有 28 項無形文化資產，實際是 29",
-"detail": "請更新 assets/js/cities.js 的 desc（README 的數字也一併檢查）。",
-"url": "",
-"group": "integrity",
-"first": "2026-12-19"
-},
 "2f8502c4e733": {
 "key": "2f8502c4e733",
 "dsha": "917d104a",
@@ -204,21 +189,6 @@
 "group": "links",
 "first": "2026-12-11"
 },
-"789da68dee37": {
-"key": "789da68dee37",
-"dsha": "eca3a2ab",
-"check": "LNK-UNSURE",
-"sev": "info",
-"site": "ch2",
-"city": "taoyuan-city",
-"item": "",
-"name": "",
-"title": "連結本次未能確認：www.fuxing.tycg.gov.tw/cp.aspx?n=7101",
-"detail": "TimeoutError: The read operation timed out。可能只是對方暫時忙碌；連續 3 次才會列為失效。\n出現在：taoyuan-city/data/eras.json：sources.url",
-"url": "https://www.fuxing.tycg.gov.tw/cp.aspx?n=7101",
-"group": "links",
-"first": "2026-12-14"
-},
 "17e2532880fd": {
 "key": "17e2532880fd",
 "dsha": "4164e130",
@@ -233,6 +203,21 @@
 "url": "https://scft.taoyuancf.org.tw/",
 "group": "links",
 "first": "2026-11-30"
+},
+"7bee3ab7eb69": {
+"key": "7bee3ab7eb69",
+"dsha": "61c57971",
+"check": "LNK-UNSURE",
+"sev": "info",
+"site": "ascent",
+"city": "",
+"item": "",
+"name": "",
+"title": "對方擋自動檢查，需人工確認：www.tgos.tw/MDE/VirtualDir_TC/Product/9981ede9-584a-4470-8c5c-dbe57…",
+"detail": "HTTP 403。這類回應代表網站拒絕自動程式，不代表網頁不存在；請偶爾用瀏覽器打開確認。\n出現在：README.md",
+"url": "https://www.tgos.tw/MDE/VirtualDir_TC/Product/9981ede9-584a-4470-8c5c-dbe579d4ecb4/",
+"group": "links",
+"first": "2026-12-11"
 },
 "ddb577f9afdc": {
 "key": "ddb577f9afdc",
@@ -263,21 +248,6 @@
 "url": "https://gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=BASIN&filetype=SHP",
 "group": "links",
 "first": "2026-12-14"
-},
-"7bee3ab7eb69": {
-"key": "7bee3ab7eb69",
-"dsha": "61c57971",
-"check": "LNK-UNSURE",
-"sev": "info",
-"site": "ascent",
-"city": "",
-"item": "",
-"name": "",
-"title": "對方擋自動檢查，需人工確認：www.tgos.tw/MDE/VirtualDir_TC/Product/9981ede9-584a-4470-8c5c-dbe57…",
-"detail": "HTTP 403。這類回應代表網站拒絕自動程式，不代表網頁不存在；請偶爾用瀏覽器打開確認。\n出現在：README.md",
-"url": "https://www.tgos.tw/MDE/VirtualDir_TC/Product/9981ede9-584a-4470-8c5c-dbe579d4ecb4/",
-"group": "links",
-"first": "2026-12-11"
 },
 "972ed4d65ddf": {
 "key": "972ed4d65ddf",
@@ -2583,6 +2553,38 @@
 }
 },
 "resolved": [
+{
+"key": "7c18c64a26e4",
+"dsha": "a58d9e78",
+"check": "INT-COUNT",
+"sev": "low",
+"site": "ch1",
+"city": "nantou-county",
+"item": "",
+"name": "",
+"title": "入口頁寫 南投縣 有 28 項無形文化資產，實際是 29",
+"detail": "請更新 assets/js/cities.js 的 desc（README 的數字也一併檢查）。",
+"url": "",
+"group": "integrity",
+"first": "2026-12-19",
+"resolved": "2026-12-19"
+},
+{
+"key": "789da68dee37",
+"dsha": "eca3a2ab",
+"check": "LNK-UNSURE",
+"sev": "info",
+"site": "ch2",
+"city": "taoyuan-city",
+"item": "",
+"name": "",
+"title": "連結本次未能確認：www.fuxing.tycg.gov.tw/cp.aspx?n=7101",
+"detail": "TimeoutError: The read operation timed out。可能只是對方暫時忙碌；連續 3 次才會列為失效。\n出現在：taoyuan-city/data/eras.json：sources.url",
+"url": "https://www.fuxing.tycg.gov.tw/cp.aspx?n=7101",
+"group": "links",
+"first": "2026-12-14",
+"resolved": "2026-12-19"
+},
 {
 "key": "75596ad02a46",
 "dsha": "b116af46",
@@ -7353,38 +7355,6 @@
 "title": "官方頁連結的案號在開放資料裡找不到",
 "detail": "案號 19831228000008。國家文化資產網是單頁應用，連結打開不會顯示錯誤，但內容會是空的。\n出現在：tainan-city/data/eras.json：sources.url；tainan-city/data/sites-official.json：url",
 "url": "https://nchdb.boch.gov.tw/assets/advanceSearch/monument/19831228000008",
-"group": "links",
-"first": "2026-12-14",
-"resolved": "2026-12-19"
-},
-{
-"key": "810ee2c64197",
-"dsha": "f7fde3d6",
-"check": "LNK-BROKEN",
-"sev": "high",
-"site": "ch1",
-"city": "tainan-city",
-"item": "",
-"name": "",
-"title": "官方頁連結的案號在開放資料裡找不到",
-"detail": "案號 19851127000064。國家文化資產網是單頁應用，連結打開不會顯示錯誤，但內容會是空的。\n出現在：tainan-city/data/eras.json：sources.url；tainan-city/data/sites-official.json：url",
-"url": "https://nchdb.boch.gov.tw/assets/advanceSearch/monument/19851127000064",
-"group": "links",
-"first": "2026-12-14",
-"resolved": "2026-12-19"
-},
-{
-"key": "3b61ca06d523",
-"dsha": "74f082af",
-"check": "LNK-BROKEN",
-"sev": "high",
-"site": "ch1",
-"city": "tainan-city",
-"item": "",
-"name": "",
-"title": "官方頁連結的案號在開放資料裡找不到",
-"detail": "案號 19831228000007。國家文化資產網是單頁應用，連結打開不會顯示錯誤，但內容會是空的。\n出現在：tainan-city/data/eras.json：sources.url；tainan-city/data/sites-official.json：url",
-"url": "https://nchdb.boch.gov.tw/assets/advanceSearch/monument/19831228000007",
 "group": "links",
 "first": "2026-12-14",
 "resolved": "2026-12-19"

@@ -1,6 +1,6 @@
 # 文資網站健檢報告　2026-12-19
 
-- 檢測等級：每週｜執行項目：official、integrity、live、links、news、system｜耗時 476 秒
+- 檢測等級：每週｜執行項目：official、integrity、live、links、news、system｜耗時 460 秒
 - 範圍：22 個縣市、3,038 處有形文化資產、627 項無形文化資產、562 件古物、11,332 個不重複網址
 - 網頁版報告（可篩選）：`index.html`｜試算表：`reports/latest.csv`
 
@@ -10,46 +10,24 @@
 |---|---|---|
 | 高 | 0 | 7 天內 |
 | 中 | 2 | 30 天內 |
-| 低 | 4 | 90 天內 |
-| 參考 | 136 | 看過即可 |
+| 低 | 0 | 90 天內 |
+| 參考 | 135 | 看過即可 |
 
-本次新發現 3 項｜已解決 10 項｜逾期 0 項｜列為例外 13 項
+本次新發現 0 項｜已解決 2 項｜逾期 0 項｜列為例外 16 項
 
 ## 各網站
 
 | 網站 | 狀態 | 高 | 中 | 低 | 參考 |
 |---|---|---|---|---|---|
-| [文資知識網站（第一網站）](https://cultural.123hi.org/) | 留意 | 0 | 1 | 1 | 42 |
-| [文資知識網站（第二網站）](https://cultural2.123hi.org/) | 留意 | 0 | 1 | 0 | 89 |
+| [文資知識網站（第一網站）](https://cultural.123hi.org/) | 留意 | 0 | 1 | 0 | 42 |
+| [文資知識網站（第二網站）](https://cultural2.123hi.org/) | 留意 | 0 | 1 | 0 | 88 |
 | [文資達人訪查](https://cultural-visit.123hi.org/) | 良好 | 0 | 0 | 0 | 0 |
 | [文資地圖集](https://cultural-atlas.123hi.org/) | 良好 | 0 | 0 | 0 | 0 |
 | [鄉鎮文資性格卡](https://cultural-town.123hi.org/) | 良好 | 0 | 0 | 0 | 0 |
 | [鐵道文資](https://cultural-rail.123hi.org/) | 良好 | 0 | 0 | 0 | 0 |
 | [從海口到山頂](https://cultural-ascent.123hi.org/) | 良好 | 0 | 0 | 0 | 3 |
 
-## 官方資料比對（3）
-
-與文化部文化資產局開放資料逐筆比對：有沒有新指定或登錄、廢止、升格、改名、新公告。
-
-### 官方新增古物（3）
-
-建議：網站的古物依展示點收錄。這件古物若在已收錄的展示點、或有公開展示，值得加入。
-
-更新方法：
-
-1. 確認古物的保管單位是否公開展示。
-2. 在 data/ich.json 對應展示點的 antiquities 新增（name、level、registered、note）；沒有展示點就新增一個 venue。
-3. 在主網站執行 python3 tools/build_data.py（重新產生各縣市 js/data.js），再執行 python3 tools/build_search.py（全站搜尋索引）。
-4. 各 repo 開 PR 合併到 main；第二網站的縣市先合併 Cultural_Heritage2，再合併 Cultural_Heritage。合併後確認 GitHub Pages 部署成功。
-
-| 優先度 | 縣市 | 內容 | 首次發現 | 期限 |
-|---|---|---|---|---|
-| 低 |  | 官方新增古物「祀典大天后宮「平臺紀略碑」」<br><sub>等級：一般古物｜所在：｜公告：None<br>網站的古物是依展示點收錄；若這件古物有公開展示，可考慮加入。</sub> | 2026-12-14 | 2027-03-14 |
-| 低 |  | 官方新增古物「祀典大天后宮「靖海將軍施公功德碑」」<br><sub>等級：一般古物｜所在：｜公告：None<br>網站的古物是依展示點收錄；若這件古物有公開展示，可考慮加入。</sub> | 2026-12-14 | 2027-03-14 |
-| 低 |  | 官方新增古物「臺灣祀典武廟「大丈夫」匾」<br><sub>等級：一般古物｜所在：｜公告：None<br>網站的古物是依展示點收錄；若這件古物有公開展示，可考慮加入。</sub> | 2026-12-14 | 2027-03-14 |
-
-
-## 連結（7）
+## 連結（6）
 
 網站裡每一個對外連結是否還打得開、有沒有搬家；照片在維基共享資源是否還在。
 
@@ -70,7 +48,7 @@
 | 中 | 屏東縣 | [連結連續 8 次連不上：www.cultural.pthg.gov.tw/vipzone/Default.aspx](https://www.cultural.pthg.gov.tw/vipzone/Default.aspx)<br><sub>最近一次：URLError: <urlopen error [Errno 101] Network is unreachable>。可能是對方擋掉自動檢查，請用瀏覽器打開確認。<br>出現在：pingtung-county/data/sites-official.json：open</sub> | 2026-11-30 | 2026-12-30 |
 | 中 | 桃園市 | [連結連續 8 次連不上：scft.taoyuancf.org.tw/](https://scft.taoyuancf.org.tw/)<br><sub>最近一次：URLError: <urlopen error [Errno -2] Name or service not known>。可能是對方擋掉自動檢查，請用瀏覽器打開確認。<br>出現在：taoyuan-city/data/sites-official.json：open</sub> | 2026-11-30 | 2026-12-30 |
 
-### 連結未能確認（5）
+### 連結未能確認（4）
 
 建議：先不用處理。連續多次連不上才會升級成「連結失效」。
 
@@ -83,26 +61,7 @@
 | 參考 |  | [對方擋自動檢查，需人工確認：www.tgos.tw/MDE/VirtualDir_TC/Product/9981ede9-584a-4470-8c5c-dbe57…](https://www.tgos.tw/MDE/VirtualDir_TC/Product/9981ede9-584a-4470-8c5c-dbe579d4ecb4/)<br><sub>HTTP 403。這類回應代表網站拒絕自動程式，不代表網頁不存在；請偶爾用瀏覽器打開確認。<br>出現在：README.md</sub> | 2026-12-11 | — |
 | 參考 |  | [連結本次未能確認：gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=BASIN&filetyp…](https://gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=BASIN&filetype=SHP)<br><sub>ConnectionResetError: [Errno 104] Connection reset by peer。可能只是對方暫時忙碌；連續 3 次才會列為失效。<br>出現在：README.md</sub> | 2026-12-14 | — |
 | 參考 |  | [連結本次未能確認：gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=RIVERLIN&file…](https://gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=RIVERLIN&filetype=SHP)<br><sub>ConnectionResetError: [Errno 104] Connection reset by peer。可能只是對方暫時忙碌；連續 3 次才會列為失效。<br>出現在：README.md</sub> | 2026-12-14 | — |
-| 參考 | 桃園市 | [連結本次未能確認：www.fuxing.tycg.gov.tw/cp.aspx?n=7101](https://www.fuxing.tycg.gov.tw/cp.aspx?n=7101)<br><sub>TimeoutError: The read operation timed out。可能只是對方暫時忙碌；連續 3 次才會列為失效。<br>出現在：taoyuan-city/data/eras.json：sources.url</sub> | 2026-12-14 | — |
 | 參考 | 宜蘭縣 | [對方擋自動檢查，需人工確認：www.moc.gov.tw/en/information_108_75034.html](https://www.moc.gov.tw/en/information_108_75034.html)<br><sub>HTTP 403。這類回應代表網站拒絕自動程式，不代表網頁不存在；請偶爾用瀏覽器打開確認。<br>出現在：yilan-county/data/eras.json：sources.url</sub> | 2026-12-11 | — |
-
-
-## 內部一致性（1）
-
-資料之間對不對得起來、照片與語音檔在不在、網頁資料是否重新產生、姊妹站資料是否過期、有沒有不該出現的個資。
-
-### 入口頁數量與實際不符（1）
-
-建議：新增或移除文資後，入口頁卡片與 README 的數字要跟著改。
-
-更新方法：
-
-1. 修改主網站 assets/js/cities.js 該縣市的 desc，以及 README 的數量。
-2. 各 repo 開 PR 合併到 main；第二網站的縣市先合併 Cultural_Heritage2，再合併 Cultural_Heritage。合併後確認 GitHub Pages 部署成功。
-
-| 優先度 | 縣市 | 內容 | 首次發現 | 期限 |
-|---|---|---|---|---|
-| 低・新 | 南投縣 | 入口頁寫 南投縣 有 28 項無形文化資產，實際是 29<br><sub>請更新 assets/js/cities.js 的 desc（README 的數字也一併檢查）。</sub> | 2026-12-19 | 2027-03-19 |
 
 
 ## 新聞線索（131）
@@ -237,8 +196,8 @@
 | 參考 | 臺北市 | [新聞提到「北投穀倉」：台北北投穀倉12月17日開工修復 總經費1.4億元預計117年底完工](https://news.google.com/rss/articles/CBMixAJBVV95cUxQcmlXM2FnN2VLNmhzNnBiaWRIRGxRYzFKRjdScU1XMnZDUnRBWG1kUW1lMXNnM1hIVHNCVzNTR2twQ01LVmtWQmd3ZS1aLTBkV0NTOHk0N2ZMV2tZOFR6WDlGUGd0TG5VOEFLa3J3SEdXOUpZTEVweno2SlAwMEdBZlYwdFQ2dFM2Y3hpYmlNZUhqYU1KY3V4VWxZOGp0bjJDTjRDRDdUS05HUzVHSVFSQ0M4clhnYS02cHFTS3V4VDdWajNGLTZ1d0RWTzZNcDNscnpMbEVLRmRvVDZKV0FfTFJJWVZPTkhkeTcyYkRNMjd2dzBLemx3U200eWdtRURwZHhXSWtLdFI4ajJoY2FpSDAwMXprLXhUYUxpTXRQelZrbEhqcFRjdXVVY3BrUWg1eVd6NTQ0Y1k4eGZBRktDUm5MRlY?oc=5)<br><sub>LIFE 生活網・2026-12-18（關鍵字：歷史建築 拆除）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-19 | — |
 | 參考 | 臺北市 | [新聞提到「國父紀念館」：北捷國父紀念館、市政府站閘門檔全拆除改紅綠燈號指示- 地方](https://news.google.com/rss/articles/CBMibkFVX3lxTE1PN3RtdFdkaTZvV1U1Q1ltZzg1RFdEQjVJN1QyZWZSUGVudHBZVXFvTHBiekhIUW5ON2Z1R01oangyTUQ1U0UwYVBmX3FkTDF2b2hIa05GSkZ2VjdjVUJBZzV0cFJnZ04zWHRPel9n?oc=5)<br><sub>華視新聞網・2026-12-10（關鍵字：歷史建築 拆除）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-14 | — |
 | 參考 | 臺北市 | [新聞提到「艋舺青山宮」：艋舺青山宮2匾額、鄭用錫父母誥命 北市指定古物](https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tRVgxU0RMRGlCSmt5aGV6VURfR1JQN3F0X2FISVd6TFZZR2FmUS1qandJVjdscEZwczh1V1VpX05fc3J3NzVaWU8wVGV3RHdHUFE?oc=5)<br><sub>蕃新聞・2026-12-17（關鍵字：指定古蹟 公告）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-19 | — |
-| 參考・新 | 臺北市 | [新聞提到「艋舺青山宮」：艋舺青山宮古匾等3件獲指定古物呈現清代台灣社會面貌｜ 地方](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iaDkwR2dJRUhOR0FVcUk1S3ZQTkNuZ0tnNlRibHRpSl9LVVQtV0kzS25yTWtzZ0FfcDZ5U3JqRmNjNUl4M0tYckpiem5tTEs2UXR3MGozM201b2ROTW9r?oc=5)<br><sub>中央社 CNA・2026-12-17（關鍵字：重要古物 指定）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-19 | — |
-| 參考・新 | 臺北市 | [新聞提到「艋舺青山宮」：鄭用錫父母五色誥命及艋舺青山宮古匾 獲指定為臺北市古物文化資產](https://news.google.com/rss/articles/CBMiUkFVX3lxTE56OWlXN2tOUGdzYWhWR3gzZmw1RHRFZ3Bkbk81TkdGWkdRa2t4NjlCLXAyNUNEV1ppSXhtOWU3c3VlajJ3dURnQVY5X084ZXVnM1E?oc=5)<br><sub>蕃新聞・2026-12-17（關鍵字：重要古物 指定）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-19 | — |
+| 參考 | 臺北市 | [新聞提到「艋舺青山宮」：艋舺青山宮古匾等3件獲指定古物呈現清代台灣社會面貌｜ 地方](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iaDkwR2dJRUhOR0FVcUk1S3ZQTkNuZ0tnNlRibHRpSl9LVVQtV0kzS25yTWtzZ0FfcDZ5U3JqRmNjNUl4M0tYckpiem5tTEs2UXR3MGozM201b2ROTW9r?oc=5)<br><sub>中央社 CNA・2026-12-17（關鍵字：重要古物 指定）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-19 | — |
+| 參考 | 臺北市 | [新聞提到「艋舺青山宮」：鄭用錫父母五色誥命及艋舺青山宮古匾 獲指定為臺北市古物文化資產](https://news.google.com/rss/articles/CBMiUkFVX3lxTE56OWlXN2tOUGdzYWhWR3gzZmw1RHRFZ3Bkbk81TkdGWkdRa2t4NjlCLXAyNUNEV1ppSXhtOWU3c3VlajJ3dURnQVY5X084ZXVnM1E?oc=5)<br><sub>蕃新聞・2026-12-17（關鍵字：重要古物 指定）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-19 | — |
 | 參考 | 桃園市 | [新聞提到「大溪蘭室」：桃園文化資產保存展豐碩成果 景福宮、大溪蘭室勇奪國家級殊榮](https://news.google.com/rss/articles/CBMiQkFVX3lxTE53WDFTdWtGUWhBSXRPc1hhSW9zZVg5RWN6dks5SEFJdXo4dDNGOXVxMnVzSHF1UHhESVpsdENUbXdOQQ?oc=5)<br><sub>墨新聞-MORE News・2026-11-25（關鍵字：文化資產審議 通過）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-14 | — |
 | 參考 | 桃園市 | [新聞提到「大溪蘭室」：桃園文化資產保存展豐碩成果 景福宮、大溪蘭室勇奪國家級殊榮 ｜ 桃園電子報](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHa3BDWDQ5R2ZTeGhaMUZJY1FmZXNNREx1X0NONzFCMjN3NFA5aWJKRWZESDZPTnR0X3FtNDhWZEVLdy1WN2d6QmpPOXdRdVNGSEFMYVR3?oc=5)<br><sub>LINE TODAY・2026-11-25（關鍵字：重要古物 指定）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-03 | — |
 | 參考 | 桃園市 | [新聞提到「桃園景福宮」：桃園市副市長蘇俊賓主持會議 桃園景福宮、大溪蘭室獲國家文化資產保存獎](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xcjNyZFlqZVdhX1hsMG9rd3l5WGN1VE84VENWdDlYWFY2b3Y4RGRBdmVhZzk0TDQ2NlBvd3Y3UlNOX1dicWtfZHFiUnZVWlhfU3c?oc=5)<br><sub>蕃新聞・2026-11-25（關鍵字：文化資產審議 通過）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-11-30 | — |
@@ -264,15 +223,7 @@
 | 參考 | 雲林縣 | [新聞提到「虎尾糖廠鐵橋」：雲林縣定古蹟虎尾糖廠鐵橋開工修復串聯虎尾文化廊帶再現風華- 社會新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMi1hTVRuQTBvZEw4WElTTzRoZ2JsdmZmQWVHN2E2VTU5am80NEllclFhMmF2VXc0WF93d0hkLU9uSFgxWDVlQWJBYTlEaHl6akJJZ1VBN1RCY3JTYkRnOHRqYVpoOFh4YjZ1MlpkVHgwRG9ZeXFxM1ZqTjVWX3BfczJHLWNsbGVSWWppYWIzTQ?oc=5)<br><sub>PChome Online 新聞・2026-12-04（關鍵字：古蹟 修復 完工）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-07 | — |
 | 參考 | 雲林縣 | [新聞提到「虎尾糖廠鐵橋」：雲林虎尾糖廠鐵橋啟動修復 英、日鋼構建材印記見證歷史！](https://news.google.com/rss/articles/CBMia0FVX3lxTFAwejVpYlBXcDk3a3V5U3pKeV9FT0JmT0ZveDdfREQ4T2d5LS1yQ2ZkNWludTVOYnlBVjAySTNjUjd6b0hvOVBBcEwxNHRfdXdlWmdpZ0tETW5BbkRUeGRrdEN3aEhyNzBsLTE0?oc=5)<br><sub>台灣華報・2026-12-04（關鍵字：歷史建築 修復 啟用）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-11 | — |
 
-## 已解決（10）
+## 已解決（2）
 
-- 「交通部台鐵管理局花蓮管理處」的名稱與官方資料不同
-- 「沙美基督長老教會教堂」的官方代表圖與官方資料不同
-- 「臺中刑務所演武場(舊稱：刑務所演武場)」的開放時間與官方資料不同
-- 「七海寓所（蔣經國故居）」的座標與官方資料不同
-- 官方有「長安西路231號」，網站還沒有收錄
-- 官方有「周峯永校長故居」，網站還沒有收錄
-- 官方有無形文資「Tninun druseno na Seediq bale/Sediq balay/Seejiq balay賽德克族傳統男子工藝－藤編、弓織、苧麻編織」，網站還沒有收錄
-- 「八通關古道」有新的官方公告（變更/修正）
-- 「建國啤酒廠」有新的官方公告（變更/修正）
-- 「建國啤酒廠」有新的官方公告（變更/修正）
+- 入口頁寫 南投縣 有 28 項無形文化資產，實際是 29
+- 連結本次未能確認：www.fuxing.tycg.gov.tw/cp.aspx?n=7101
