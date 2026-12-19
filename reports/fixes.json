@@ -1,5 +1,71 @@
 [
  {
+  "id": "2026-12-19b",
+  "date": "2026-12-19",
+  "title": "新增 2 處新登錄文資、1 項無形文資、3 件古物，更名與開放時間依官方",
+  "by": "Allan 指示，Claude 執行",
+  "summary": "12/19 健檢列出的新發現：官方新登錄的文資、花蓮管理處更名、開放時間與代表圖異動。修正檢測程式後重新檢測的同一批結果。",
+  "before": {
+   "high": 2,
+   "medium": 7,
+   "low": 5
+  },
+  "after": null,
+  "items": [
+   "新增有形文資 2 處：周峯永校長故居（花蓮縣紀念建築，花蓮縣類別加上紀念建築）、長安西路231號（臺北市定古蹟），全臺 3,036 → 3,038 處",
+   "新增無形文資：南投縣「賽德克族傳統男子工藝－藤編、弓織、苧麻編織」，全臺 626 → 627 項",
+   "新增古物 3 件：祀典大天后宮「平臺紀略碑」「靖海將軍施公功德碑」、祀典武廟「大丈夫」匾，全臺 559 → 562 件",
+   "依官方更名：交通部台鐵管理局花蓮管理處 → 鐵道部花蓮港出張所（12/17 公告），介紹同步改寫",
+   "臺中刑務所演武場開放時間依官方；七海寓所座標依官方更新；沙美基督長老教會教堂代表圖更新",
+   "姊妹站重建同步：文資達人訪查、鐵道、鄉鎮卡、海拔版、地圖集；地圖集的斷層、土石流、崩塌重算",
+   "例外清單加入 2 筆：花蓮管理處的更名公告、七海寓所的土地範圍公告"
+  ],
+  "prs": [
+   {
+    "repo": "Cultural_Heritage2",
+    "number": 20,
+    "url": "https://github.com/allanloplus/Cultural_Heritage2/pull/20"
+   },
+   {
+    "repo": "Cultural_Heritage",
+    "number": 44,
+    "url": "https://github.com/allanloplus/Cultural_Heritage/pull/44"
+   },
+   {
+    "repo": "Cultural_Heritage_Master",
+    "number": 15,
+    "url": "https://github.com/allanloplus/Cultural_Heritage_Master/pull/15"
+   },
+   {
+    "repo": "Cultural_Rail",
+    "number": 9,
+    "url": "https://github.com/allanloplus/Cultural_Rail/pull/9"
+   },
+   {
+    "repo": "Cultural_Town",
+    "number": 6,
+    "url": "https://github.com/allanloplus/Cultural_Town/pull/6"
+   },
+   {
+    "repo": "Cultural_Ascent",
+    "number": 8,
+    "url": "https://github.com/allanloplus/Cultural_Ascent/pull/8"
+   },
+   {
+    "repo": "Cultural_Atlas",
+    "number": 16,
+    "url": "https://github.com/allanloplus/Cultural_Atlas/pull/16"
+   }
+  ],
+  "notes": [
+   "新內容只依文資局開放資料撰寫，2 處新文資目前沒有照片；長安西路231號官方只寫 1920 年代，網站以 1925 年排序",
+   "3 件新古物官方資料沒有登錄日期，網站登錄日期欄留空",
+   "地圖集的淹水潛勢：水利署圖資站連續斷線，沿用 11/15 的結果；新增或座標更新的 7 處淹水欄位尚未計算，暫列為 0",
+   "2 個連不上的連結（屏東勝利新村網站、桃園憲光二村說明裡的網址）仍未能確認，請用瀏覽器打開看看",
+   "新聞線索沒有逐則閱讀"
+  ]
+ },
+ {
   "id": "2026-12-19",
   "date": "2026-12-19",
   "title": "修正檢測程式：開放資料下載中斷時，不再誤判官方頁連結失效",
