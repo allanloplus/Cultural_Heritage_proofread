@@ -1,8 +1,4 @@
 ﻿編號,優先度,檢測類別,檢測項目,網站,縣市,文資,內容,說明,網址,首次發現,處理期限,逾期,本次新發現,建議
-2f8502c4e733,中,連結,連結失效,文資知識網站（第一網站）,屏東縣,屏東市勝利新村、崇仁新村（成功區）日治時期軍官眷舍,連結連續 8 次連不上：www.cultural.pthg.gov.tw/vipzone/Default.aspx,"最近一次：URLError: <urlopen error [Errno 101] Network is unreachable>。可能是對方擋掉自動檢查，請用瀏覽器打開確認。
-出現在：pingtung-county/data/sites-official.json：open",https://www.cultural.pthg.gov.tw/vipzone/Default.aspx,2026-11-30,2026-12-30,,,找新網址取代；找不到就改連到該機關首頁、網站時光機（web.archive.org）的存檔，或拿掉連結並保留出處文字。
-17e2532880fd,中,連結,連結失效,文資知識網站（第二網站）,桃園市,龜山憲光二村,連結連續 8 次連不上：scft.taoyuancf.org.tw/,"最近一次：URLError: <urlopen error [Errno -2] Name or service not known>。可能是對方擋掉自動檢查，請用瀏覽器打開確認。
-出現在：taoyuan-city/data/sites-official.json：open",https://scft.taoyuancf.org.tw/,2026-11-30,2026-12-30,,,找新網址取代；找不到就改連到該機關首頁、網站時光機（web.archive.org）的存檔，或拿掉連結並保留出處文字。
 7bee3ab7eb69,參考,連結,連結未能確認,從海口到山頂,,,對方擋自動檢查，需人工確認：www.tgos.tw/MDE/VirtualDir_TC/Product/9981ede9-584a-4470-8c5c-dbe57…,"HTTP 403。這類回應代表網站拒絕自動程式，不代表網頁不存在；請偶爾用瀏覽器打開確認。
 出現在：README.md",https://www.tgos.tw/MDE/VirtualDir_TC/Product/9981ede9-584a-4470-8c5c-dbe579d4ecb4/,2026-12-11,,,,先不用處理。連續多次連不上才會升級成「連結失效」。
 5c68a2b96327,參考,連結,連結未能確認,從海口到山頂,,,連結本次未能確認：gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=BASIN&filetyp…,"ConnectionResetError: [Errno 104] Connection reset by peer。可能只是對方暫時忙碌；連續 3 次才會列為失效。

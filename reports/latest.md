@@ -1,7 +1,7 @@
 # 文資網站健檢報告　2026-12-19
 
-- 檢測等級：每週｜執行項目：official、integrity、live、links、news、system｜耗時 460 秒
-- 範圍：22 個縣市、3,038 處有形文化資產、627 項無形文化資產、562 件古物、11,332 個不重複網址
+- 檢測等級：每週｜執行項目：official、integrity、live、links、news、system｜耗時 395 秒
+- 範圍：22 個縣市、3,038 處有形文化資產、627 項無形文化資產、562 件古物、11,331 個不重複網址
 - 網頁版報告（可篩選）：`index.html`｜試算表：`reports/latest.csv`
 
 ## 摘要
@@ -9,44 +9,27 @@
 | 優先度 | 件數 | 處理期限 |
 |---|---|---|
 | 高 | 0 | 7 天內 |
-| 中 | 2 | 30 天內 |
+| 中 | 0 | 30 天內 |
 | 低 | 0 | 90 天內 |
 | 參考 | 135 | 看過即可 |
 
-本次新發現 0 項｜已解決 2 項｜逾期 0 項｜列為例外 16 項
+本次新發現 0 項｜已解決 1 項｜逾期 0 項｜列為例外 18 項
 
 ## 各網站
 
 | 網站 | 狀態 | 高 | 中 | 低 | 參考 |
 |---|---|---|---|---|---|
-| [文資知識網站（第一網站）](https://cultural.123hi.org/) | 留意 | 0 | 1 | 0 | 42 |
-| [文資知識網站（第二網站）](https://cultural2.123hi.org/) | 留意 | 0 | 1 | 0 | 88 |
+| [文資知識網站（第一網站）](https://cultural.123hi.org/) | 良好 | 0 | 0 | 0 | 42 |
+| [文資知識網站（第二網站）](https://cultural2.123hi.org/) | 良好 | 0 | 0 | 0 | 88 |
 | [文資達人訪查](https://cultural-visit.123hi.org/) | 良好 | 0 | 0 | 0 | 0 |
 | [文資地圖集](https://cultural-atlas.123hi.org/) | 良好 | 0 | 0 | 0 | 0 |
 | [鄉鎮文資性格卡](https://cultural-town.123hi.org/) | 良好 | 0 | 0 | 0 | 0 |
 | [鐵道文資](https://cultural-rail.123hi.org/) | 良好 | 0 | 0 | 0 | 0 |
 | [從海口到山頂](https://cultural-ascent.123hi.org/) | 良好 | 0 | 0 | 0 | 3 |
 
-## 連結（6）
+## 連結（4）
 
 網站裡每一個對外連結是否還打得開、有沒有搬家；照片在維基共享資源是否還在。
-
-### 連結失效（2）
-
-建議：找新網址取代；找不到就改連到該機關首頁、網站時光機（web.archive.org）的存檔，或拿掉連結並保留出處文字。
-
-更新方法：
-
-1. 用瀏覽器打開確認真的失效（有些網站只擋自動檢查）。
-2. 搜尋頁面標題找新網址。
-3. 修改「出現在」列出的檔案（多半是 data/eras.json 的 sources 或 config.json）。
-4. 在主網站執行 python3 tools/build_data.py（重新產生各縣市 js/data.js），再執行 python3 tools/build_search.py（全站搜尋索引）。
-5. 確認沒問題但檢測一直誤報的，加到 config/ignore.json。
-
-| 優先度 | 縣市 | 內容 | 首次發現 | 期限 |
-|---|---|---|---|---|
-| 中 | 屏東縣 | [連結連續 8 次連不上：www.cultural.pthg.gov.tw/vipzone/Default.aspx](https://www.cultural.pthg.gov.tw/vipzone/Default.aspx)<br><sub>最近一次：URLError: <urlopen error [Errno 101] Network is unreachable>。可能是對方擋掉自動檢查，請用瀏覽器打開確認。<br>出現在：pingtung-county/data/sites-official.json：open</sub> | 2026-11-30 | 2026-12-30 |
-| 中 | 桃園市 | [連結連續 8 次連不上：scft.taoyuancf.org.tw/](https://scft.taoyuancf.org.tw/)<br><sub>最近一次：URLError: <urlopen error [Errno -2] Name or service not known>。可能是對方擋掉自動檢查，請用瀏覽器打開確認。<br>出現在：taoyuan-city/data/sites-official.json：open</sub> | 2026-11-30 | 2026-12-30 |
 
 ### 連結未能確認（4）
 
@@ -223,7 +206,6 @@
 | 參考 | 雲林縣 | [新聞提到「虎尾糖廠鐵橋」：雲林縣定古蹟虎尾糖廠鐵橋開工修復串聯虎尾文化廊帶再現風華- 社會新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMi1hTVRuQTBvZEw4WElTTzRoZ2JsdmZmQWVHN2E2VTU5am80NEllclFhMmF2VXc0WF93d0hkLU9uSFgxWDVlQWJBYTlEaHl6akJJZ1VBN1RCY3JTYkRnOHRqYVpoOFh4YjZ1MlpkVHgwRG9ZeXFxM1ZqTjVWX3BfczJHLWNsbGVSWWppYWIzTQ?oc=5)<br><sub>PChome Online 新聞・2026-12-04（關鍵字：古蹟 修復 完工）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-07 | — |
 | 參考 | 雲林縣 | [新聞提到「虎尾糖廠鐵橋」：雲林虎尾糖廠鐵橋啟動修復 英、日鋼構建材印記見證歷史！](https://news.google.com/rss/articles/CBMia0FVX3lxTFAwejVpYlBXcDk3a3V5U3pKeV9FT0JmT0ZveDdfREQ4T2d5LS1yQ2ZkNWludTVOYnlBVjAySTNjUjd6b0hvOVBBcEwxNHRfdXdlWmdpZ0tETW5BbkRUeGRrdEN3aEhyNzBsLTE0?oc=5)<br><sub>台灣華報・2026-12-04（關鍵字：歷史建築 修復 啟用）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-11 | — |
 
-## 已解決（2）
+## 已解決（1）
 
-- 入口頁寫 南投縣 有 28 項無形文化資產，實際是 29
-- 連結本次未能確認：www.fuxing.tycg.gov.tw/cp.aspx?n=7101
+- 連結連續 8 次連不上：scft.taoyuancf.org.tw/
