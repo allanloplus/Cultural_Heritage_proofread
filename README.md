@@ -8,7 +8,7 @@
 
 ## 檢測什麼
 
-重點是兩個文資知識網站（[Cultural_Heritage](https://github.com/allanloplus/Cultural_Heritage)、[Cultural_Heritage2](https://github.com/allanloplus/Cultural_Heritage2)，22 個縣市、3,036 處有形文化資產、626 項無形文化資產、559 件古物），五個姊妹站一併檢查上線狀態與資料是否同步。
+重點是兩個文資知識網站（[Cultural_Heritage](https://github.com/allanloplus/Cultural_Heritage)、[Cultural_Heritage2](https://github.com/allanloplus/Cultural_Heritage2)，22 個縣市、3,038 處有形文化資產、627 項無形文化資產、562 件古物），五個姊妹站一併檢查上線狀態與資料是否同步。
 
 | 類別 | 找什麼 | 怎麼確認 |
 |---|---|---|
