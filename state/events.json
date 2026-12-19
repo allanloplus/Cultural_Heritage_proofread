@@ -1,18 +1,5 @@
 [
 {
-"key": "7c13f9c7a4ab",
-"check": "OFF-ANN",
-"sev": "medium",
-"site": "ch1",
-"city": "hualien-county",
-"item": "yuli-batongguangudao",
-"name": "八通關古道",
-"title": "「八通關古道」有新的官方公告（變更/修正）",
-"detail": "公告：2026-11-11 變更/修正 文授資局蹟字第11530109691號\n請到國家文化資產網看公告內容（範圍變更、名稱修正、保存者異動、廢止等），再決定網站介紹是否要改。",
-"url": "https://nchdb.boch.gov.tw/assets/advanceSearch/monument/19870417000001",
-"detected": "2026-11-22"
-},
-{
 "key": "972ed4d65ddf",
 "check": "NEWS-NEW",
 "sev": "info",
@@ -1071,34 +1058,6 @@
 "detected": "2026-12-07"
 },
 {
-"key": "7d7ce7aee2c7",
-"dsha": "67ad17a1",
-"check": "OFF-ANN",
-"sev": "medium",
-"site": "ch2",
-"city": "taipei-city",
-"item": "zhongshan-jianguopijiuchang",
-"name": "建國啤酒廠",
-"title": "「建國啤酒廠」有新的官方公告（變更/修正）",
-"detail": "公告：2026-11-18 變更/修正 北市文化二字第11530416231號\n請到國家文化資產網看公告內容（範圍變更、名稱修正、保存者異動、廢止等），再決定網站介紹是否要改。",
-"url": "https://nchdb.boch.gov.tw/assets/advanceSearch/monument/20120329000001",
-"detected": "2026-12-11"
-},
-{
-"key": "f1429dd24765",
-"dsha": "50fbdf83",
-"check": "OFF-ANN",
-"sev": "medium",
-"site": "ch2",
-"city": "taipei-city",
-"item": "zhongshan-jianguopijiuchang",
-"name": "建國啤酒廠",
-"title": "「建國啤酒廠」有新的官方公告（變更/修正）",
-"detail": "公告：2026-10-30 變更/修正 北市文化二字第11530402611號\n請到國家文化資產網看公告內容（範圍變更、名稱修正、保存者異動、廢止等），再決定網站介紹是否要改。",
-"url": "https://nchdb.boch.gov.tw/assets/advanceSearch/monument/20120329000001",
-"detected": "2026-12-11"
-},
-{
 "key": "324d64c41e72",
 "dsha": "77a53746",
 "check": "NEWS-SITE",
@@ -2036,6 +1995,36 @@
 "detail": "信吉衛視+・2026-11-16（關鍵字：歷史建築 修復 啟用）\n請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。",
 "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MWHhHOUFJaTlwVGtyNTd1WFpHMm1YczFpRXpqeFRVajFiTE1sVm9ja0J2WENueFk2SkhIdzVaaVZITnVpVjBhaDBlQWNoX2h0?oc=5",
 "date": "2026-11-16",
+"detected": "2026-12-19"
+},
+{
+"key": "84c92dc57e26",
+"dsha": "864203e1",
+"check": "NEWS-SITE",
+"sev": "info",
+"site": "ch2",
+"city": "taipei-city",
+"item": "wanhua-mengxiaqingshan",
+"name": "艋舺青山宮",
+"title": "新聞提到「艋舺青山宮」：艋舺青山宮古匾等3件獲指定古物呈現清代台灣社會面貌| 地方",
+"detail": "中央社 CNA・2026-12-17（關鍵字：重要古物 指定）\n請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iaDkwR2dJRUhOR0FVcUk1S3ZQTkNuZ0tnNlRibHRpSl9LVVQtV0kzS25yTWtzZ0FfcDZ5U3JqRmNjNUl4M0tYckpiem5tTEs2UXR3MGozM201b2ROTW9r?oc=5",
+"date": "2026-12-17",
+"detected": "2026-12-19"
+},
+{
+"key": "002246cbb55f",
+"dsha": "8782b5af",
+"check": "NEWS-SITE",
+"sev": "info",
+"site": "ch2",
+"city": "taipei-city",
+"item": "wanhua-mengxiaqingshan",
+"name": "艋舺青山宮",
+"title": "新聞提到「艋舺青山宮」：鄭用錫父母五色誥命及艋舺青山宮古匾 獲指定為臺北市古物文化資產",
+"detail": "蕃新聞・2026-12-17（關鍵字：重要古物 指定）\n請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56OWlXN2tOUGdzYWhWR3gzZmw1RHRFZ3Bkbk81TkdGWkdRa2t4NjlCLXAyNUNEV1ppSXhtOWU3c3VlajJ3dURnQVY5X084ZXVnM1E?oc=5",
+"date": "2026-12-17",
 "detected": "2026-12-19"
 }
 ]
