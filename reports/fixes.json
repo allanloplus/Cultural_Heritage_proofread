@@ -1,5 +1,38 @@
 [
  {
+  "id": "2026-12-19c",
+  "date": "2026-12-19",
+  "title": "依 Allan 人工確認處理 2 個連不上的連結",
+  "by": "Allan 以瀏覽器確認，Claude 執行",
+  "summary": "健檢連續 8 次連不上的兩個連結，都在官方開放時間的文字裡。Allan 用瀏覽器確認後，一個正常、一個已失效。",
+  "before": {
+   "high": 0,
+   "medium": 2,
+   "low": 0
+  },
+  "after": null,
+  "items": [
+   "屏東勝利新村創意生活園區網站：Allan 確認可正常開啟，列為人工確認正常的例外（到期日 2027-06-30）",
+   "桃園龜山憲光二村：開放資訊裡的申請表下載網址 scft.taoyuancf.org.tw 已失效，改寫為「請洽桃園市協拍中心」",
+   "第一網站各縣市頁的共用程式版本戳記重新產生（前一次修改入口頁卡片時漏了）"
+  ],
+  "prs": [
+   {
+    "repo": "Cultural_Heritage2",
+    "number": 21,
+    "url": "https://github.com/allanloplus/Cultural_Heritage2/pull/21"
+   },
+   {
+    "repo": "Cultural_Heritage",
+    "number": 46,
+    "url": "https://github.com/allanloplus/Cultural_Heritage/pull/46"
+   }
+  ],
+  "notes": [
+   "官方的憲光二村開放時間文字仍有失效網址，網站與官方因此不同，已列為例外；官方之後若修正，例外會自動失效"
+  ]
+ },
+ {
   "id": "2026-12-19b",
   "date": "2026-12-19",
   "title": "新增 2 處新登錄文資、1 項無形文資、3 件古物，更名與開放時間依官方",
