@@ -10,7 +10,11 @@
    "medium": 7,
    "low": 5
   },
-  "after": null,
+  "after": {
+   "high": 0,
+   "medium": 2,
+   "low": 0
+  },
   "items": [
    "新增有形文資 2 處：周峯永校長故居（花蓮縣紀念建築，花蓮縣類別加上紀念建築）、長安西路231號（臺北市定古蹟），全臺 3,036 → 3,038 處",
    "新增無形文資：南投縣「賽德克族傳統男子工藝－藤編、弓織、苧麻編織」，全臺 626 → 627 項",
@@ -66,9 +70,15 @@
     "repo": "Cultural_Heritage_proofread",
     "number": 12,
     "url": "https://github.com/allanloplus/Cultural_Heritage_proofread/pull/12"
+   },
+   {
+    "repo": "Cultural_Heritage_proofread",
+    "number": 13,
+    "url": "https://github.com/allanloplus/Cultural_Heritage_proofread/pull/13"
    }
   ],
   "notes": [
+   "修正後重新檢測：高 0、中 2、低 0；剩下的 2 項就是那兩個連不上的連結",
    "新內容只依文資局開放資料撰寫，2 處新文資目前沒有照片；長安西路231號官方只寫 1920 年代，網站以 1925 年排序",
    "3 件新古物官方資料沒有登錄日期，網站登錄日期欄留空",
    "地圖集的淹水潛勢：水利署圖資站連續斷線，沿用 11/15 的結果；新增或座標更新的 7 處淹水欄位尚未計算，暫列為 0",
