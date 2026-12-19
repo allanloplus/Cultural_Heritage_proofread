@@ -10,7 +10,11 @@
    "medium": 2,
    "low": 0
   },
-  "after": null,
+  "after": {
+   "high": 0,
+   "medium": 0,
+   "low": 0
+  },
   "items": [
    "屏東勝利新村創意生活園區網站：Allan 確認可正常開啟，列為人工確認正常的例外（到期日 2027-06-30）",
    "桃園龜山憲光二村：開放資訊裡的申請表下載網址 scft.taoyuancf.org.tw 已失效，改寫為「請洽桃園市協拍中心」",
@@ -26,6 +30,11 @@
     "repo": "Cultural_Heritage",
     "number": 46,
     "url": "https://github.com/allanloplus/Cultural_Heritage/pull/46"
+   },
+   {
+    "repo": "Cultural_Heritage_proofread",
+    "number": 15,
+    "url": "https://github.com/allanloplus/Cultural_Heritage_proofread/pull/15"
    }
   ],
   "notes": [
