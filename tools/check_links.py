@@ -251,8 +251,8 @@ def run(ctx):
         typ, cid = m.groups()
         rec = boch["T"].get(cid, (None, None))[1] or boch["I"].get(cid)
         if rec is None:
-            if typ in ("ptp", "antiquity", "antiquities"):
-                n_spa += 1
+            if typ in ("ptp", "antiquity", "antiquities") or ctx.get("boch_missing"):
+                n_spa += 1  # 保存技術、古物不在開放資料；開放資料有類別沒下載到時也無法判斷，只算「未能確認」
                 continue
             emit("LNK-BROKEN", "high", u, "官方頁連結的案號在開放資料裡找不到", "案號 %s。國家文化資產網是單頁應用，連結打開不會顯示錯誤，但內容會是空的。" % cid)
         else:

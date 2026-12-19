@@ -7,7 +7,7 @@
 
 基準檔 state/official-baseline.json 記下每一筆官方紀錄的公告摘要；下次檢測時，公告有增加或變動的就是「官方新公告」。
 """
-import json, math, os, re, time
+import datetime, json, math, os, re, time
 from common import CACHE, STATE, TODAY, dump, finding, git_date, http, load, log, norm_name, same_name
 import inventory
 
@@ -21,14 +21,25 @@ def boch_url(c):
     return "https://data.boch.gov.tw/opendata/" + ("assetsCase/6.1.json" if c == "6.1" else "v2/assetsCase/%s.json" % c)
 
 
-def fetch(max_age_h=20):
-    """下載 12 類開放資料到 .cache/boch/。回傳 {類別: list}；下載失敗的類別不在裡面（該類別就不比對，並在報告註明）。"""
+def fetch(max_age_h=None, info=None):
+    """下載 12 類開放資料到 .cache/boch/。回傳 {類別: list}。
+    下載失敗時改用上一次成功下載的副本（GitHub Actions 用 actions/cache 保留），並記在 info["stale"]：{類別: 副本日期}；
+    連副本都沒有的類別不在回傳值裡，記在 info["missing"]（該類別就不比對，連結檢查也不會因此判為失效）。"""
+    info = info if info is not None else {}
+    info.setdefault("stale", {})
+    info.setdefault("missing", [])
+    if max_age_h is None:  # GitHub Actions 設 BOCH_MAX_AGE_H=0：每次都重新下載，副本只在下載失敗時備用
+        max_age_h = float(os.environ.get("BOCH_MAX_AGE_H", "20"))
     out = {}
     for c in ALL:
         p = os.path.join(CACHE, "boch", c + ".json")
-        fresh = os.path.exists(p) and time.time() - os.path.getmtime(p) < max_age_h * 3600
+        stamp = p[:-5] + ".date"  # 下載成功的日期另外記：還原的副本檔案時間不可靠
+        got = open(stamp).read().strip() if os.path.exists(stamp) else (
+            datetime.date.fromtimestamp(os.path.getmtime(p)).isoformat() if os.path.exists(p) else "")
+        fresh = os.path.exists(p) and max_age_h > 0 and time.time() - os.path.getmtime(p) < max_age_h * 3600
+        ok = fresh
         if not fresh:
-            for i in range(3):
+            for i in range(4):
                 log("下載文資局開放資料", c)
                 r = http(boch_url(c), timeout=1500, gap=2, max_bytes=80_000_000)
                 try:
@@ -36,13 +47,20 @@ def fetch(max_age_h=20):
                     assert isinstance(d, list) and d
                     os.makedirs(os.path.dirname(p), exist_ok=True)
                     open(p, "wb").write(r["body"])
+                    open(stamp, "w").write(datetime.date.today().isoformat())
+                    ok = True
                     break
                 except Exception:
                     log("  失敗", r["code"], r["err"])
-                    time.sleep(20 * (i + 1))
+                    time.sleep(30 * (i + 1))
         d = load(p)
         if d:
             out[c] = d
+            if not ok:
+                info["stale"][c] = got or "不明日期"
+                log("  改用 %s 下載的副本" % info["stale"][c])
+        else:
+            info["missing"].append(c)
     return out
 
 
@@ -80,11 +98,18 @@ def _clean(s):
 
 def run(ctx):
     F, stats = [], {}
-    boch = fetch()
-    missing = [c for c in ALL if c not in boch]
+    src = {}
+    boch = fetch(info=src)
+    missing, stale = src["missing"], src["stale"]
+    ctx["boch_missing"], ctx["boch_stale"] = missing, stale
     if missing:
         F.append(finding("SYS-SOURCE", "medium", "", "文資局開放資料有 %d 類下載失敗，這幾類本次沒有比對" % len(missing),
-                         "類別：" + "、".join(missing) + "。通常是文資局伺服器忙碌，下次檢測會再試。", sub="boch"))
+                         "類別：" + "、".join(missing) + "。通常是文資局伺服器忙碌或下載被中斷，下次檢測會再試。這幾類上次的比對結果原樣保留；"
+                         "官方頁連結也不會因此判為失效。", sub="boch"))
+    if stale:
+        F.append(finding("SYS-SOURCE", "low", "", "文資局開放資料有 %d 類本次下載失敗，改用前次下載的副本比對" % len(stale),
+                         "、".join("%s（%s 的副本）" % (c, d) for c, d in sorted(stale.items())) + "。這段期間官方若有新公告，要等下次下載成功才看得到。",
+                         sub="boch-stale"))
     cities = inventory.cities()
     by_name = {}
     for c in cities:

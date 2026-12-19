@@ -39,9 +39,17 @@ jobs:
           done
           du -sh repos/*
 
+      - name: 取回上次的文資局開放資料副本（下載失敗時備用）
+        uses: actions/cache@v4
+        with:
+          path: .cache/boch
+          key: boch-${{ github.run_id }}
+          restore-keys: boch-
+
       - name: 執行健檢
         env:
           REPOS_DIR: ${{ github.workspace }}/repos
+          BOCH_MAX_AGE_H: "0"
           LEVEL_INPUT: ${{ inputs.level }}
           SCHEDULE: ${{ github.event.schedule }}
         run: |

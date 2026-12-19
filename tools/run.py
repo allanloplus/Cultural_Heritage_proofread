@@ -44,7 +44,10 @@ def main():
             f, st = mod.run(ctx)
             F += f
             stats[name] = st
-            ctx["ran"].append(name)
+            if name == "official" and ctx.get("boch_missing"):
+                log("   開放資料不完整：官方資料比對上次的結果原樣保留")  # 不算「已執行」，上次的發現不會被當成已解決
+            else:
+                ctx["ran"].append(name)
             log("   %d 項發現" % len(f), st if name != "links" else "")
         except Exception as e:  # 單一項目失敗不影響其他項目，但要在報告裡看得到
             traceback.print_exc()
