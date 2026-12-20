@@ -1,6 +1,6 @@
-# 文資網站健檢報告　2026-12-19
+# 文資網站健檢報告　2026-12-21
 
-- 檢測等級：每週｜執行項目：official、integrity、live、links、news、system｜耗時 395 秒
+- 檢測等級：每週｜執行項目：official、integrity、live、links、news、system｜耗時 436 秒
 - 範圍：22 個縣市、3,038 處有形文化資產、627 項無形文化資產、562 件古物、11,331 個不重複網址
 - 網頁版報告（可篩選）：`index.html`｜試算表：`reports/latest.csv`
 
@@ -9,29 +9,46 @@
 | 優先度 | 件數 | 處理期限 |
 |---|---|---|
 | 高 | 0 | 7 天內 |
-| 中 | 0 | 30 天內 |
+| 中 | 2 | 30 天內 |
 | 低 | 0 | 90 天內 |
 | 參考 | 135 | 看過即可 |
 
-本次新發現 0 項｜已解決 1 項｜逾期 0 項｜列為例外 18 項
+本次新發現 5 項｜已解決 3 項｜逾期 0 項｜列為例外 18 項
 
 ## 各網站
 
 | 網站 | 狀態 | 高 | 中 | 低 | 參考 |
 |---|---|---|---|---|---|
-| [文資知識網站（第一網站）](https://cultural.123hi.org/) | 良好 | 0 | 0 | 0 | 42 |
+| [文資知識網站（第一網站）](https://cultural.123hi.org/) | 良好 | 0 | 0 | 0 | 43 |
 | [文資知識網站（第二網站）](https://cultural2.123hi.org/) | 良好 | 0 | 0 | 0 | 88 |
 | [文資達人訪查](https://cultural-visit.123hi.org/) | 良好 | 0 | 0 | 0 | 0 |
-| [文資地圖集](https://cultural-atlas.123hi.org/) | 良好 | 0 | 0 | 0 | 0 |
+| [文資地圖集](https://cultural-atlas.123hi.org/) | 良好 | 0 | 0 | 0 | 1 |
 | [鄉鎮文資性格卡](https://cultural-town.123hi.org/) | 良好 | 0 | 0 | 0 | 0 |
 | [鐵道文資](https://cultural-rail.123hi.org/) | 良好 | 0 | 0 | 0 | 0 |
-| [從海口到山頂](https://cultural-ascent.123hi.org/) | 良好 | 0 | 0 | 0 | 3 |
+| [從海口到山頂](https://cultural-ascent.123hi.org/) | 留意 | 0 | 2 | 0 | 1 |
 
-## 連結（4）
+## 連結（5）
 
 網站裡每一個對外連結是否還打得開、有沒有搬家；照片在維基共享資源是否還在。
 
-### 連結未能確認（4）
+### 連結失效（2）
+
+建議：找新網址取代；找不到就改連到該機關首頁、網站時光機（web.archive.org）的存檔，或拿掉連結並保留出處文字。
+
+更新方法：
+
+1. 用瀏覽器打開確認真的失效（有些網站只擋自動檢查）。
+2. 搜尋頁面標題找新網址。
+3. 修改「出現在」列出的檔案（多半是 data/eras.json 的 sources 或 config.json）。
+4. 在主網站執行 python3 tools/build_data.py（重新產生各縣市 js/data.js），再執行 python3 tools/build_search.py（全站搜尋索引）。
+5. 確認沒問題但檢測一直誤報的，加到 config/ignore.json。
+
+| 優先度 | 縣市 | 內容 | 首次發現 | 期限 |
+|---|---|---|---|---|
+| 中・新 |  | [連結連續 3 次連不上：gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=BASIN&filetyp…](https://gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=BASIN&filetype=SHP)<br><sub>最近一次：ConnectionResetError: [Errno 104] Connection reset by peer。可能是對方擋掉自動檢查，請用瀏覽器打開確認。<br>出現在：README.md</sub> | 2026-12-21 | 2027-01-20 |
+| 中・新 |  | [連結連續 3 次連不上：gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=RIVERLIN&file…](https://gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=RIVERLIN&filetype=SHP)<br><sub>最近一次：ConnectionResetError: [Errno 104] Connection reset by peer。可能是對方擋掉自動檢查，請用瀏覽器打開確認。<br>出現在：README.md</sub> | 2026-12-21 | 2027-01-20 |
+
+### 連結未能確認（3）
 
 建議：先不用處理。連續多次連不上才會升級成「連結失效」。
 
@@ -42,12 +59,11 @@
 | 優先度 | 縣市 | 內容 | 首次發現 | 期限 |
 |---|---|---|---|---|
 | 參考 |  | [對方擋自動檢查，需人工確認：www.tgos.tw/MDE/VirtualDir_TC/Product/9981ede9-584a-4470-8c5c-dbe57…](https://www.tgos.tw/MDE/VirtualDir_TC/Product/9981ede9-584a-4470-8c5c-dbe579d4ecb4/)<br><sub>HTTP 403。這類回應代表網站拒絕自動程式，不代表網頁不存在；請偶爾用瀏覽器打開確認。<br>出現在：README.md</sub> | 2026-12-11 | — |
-| 參考 |  | [連結本次未能確認：gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=BASIN&filetyp…](https://gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=BASIN&filetype=SHP)<br><sub>ConnectionResetError: [Errno 104] Connection reset by peer。可能只是對方暫時忙碌；連續 3 次才會列為失效。<br>出現在：README.md</sub> | 2026-12-14 | — |
-| 參考 |  | [連結本次未能確認：gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=RIVERLIN&file…](https://gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=RIVERLIN&filetype=SHP)<br><sub>ConnectionResetError: [Errno 104] Connection reset by peer。可能只是對方暫時忙碌；連續 3 次才會列為失效。<br>出現在：README.md</sub> | 2026-12-14 | — |
+| 參考・新 |  | [連結本次未能確認：rdc28.cwa.gov.tw/TDB/](https://rdc28.cwa.gov.tw/TDB/)<br><sub>URLError: <urlopen error timed out>。可能只是對方暫時忙碌；連續 3 次才會列為失效。<br>出現在：assets/js/layers/survived.js</sub> | 2026-12-21 | — |
 | 參考 | 宜蘭縣 | [對方擋自動檢查，需人工確認：www.moc.gov.tw/en/information_108_75034.html](https://www.moc.gov.tw/en/information_108_75034.html)<br><sub>HTTP 403。這類回應代表網站拒絕自動程式，不代表網頁不存在；請偶爾用瀏覽器打開確認。<br>出現在：yilan-county/data/eras.json：sources.url</sub> | 2026-12-11 | — |
 
 
-## 新聞線索（131）
+## 新聞線索（132）
 
 近期新聞標題是否提到網站收錄的文資，或出現新的指定、登錄。只是線索，要看過內容才能判斷。
 
@@ -64,7 +80,7 @@
 | 參考 |  | [可能有新的指定或登錄：總統賴清德贈匾彰化南瑤宮 盼升格國定古蹟延續百年香火](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGUkZ2ZTU3b2M2ZEdteVVuTWl5a25nd1dyYnJDS1dQSy01UWV6M3JxVF9PdDVzWnJCOW5UNlhzRU11LU9WQmRiTFpsTnlfQzZvQXIwQkR5dw?oc=5)<br><sub>觀傳媒・2026-11-19（關鍵字：升格國定古蹟）<br>官方開放資料通常晚幾週才更新；若確定是新指定／登錄，可先記下，等開放資料出現後一併新增。</sub> | 2026-11-22 | — |
 | 參考 |  | [可能有新的指定或登錄：金門烏坵嶼燈塔升格國定古蹟　將成全台第4座](https://news.google.com/rss/articles/CBMiR0FVX3lxTE03bjQwYkdIeU5UR1I3M2t3amt6NXYxcVdWZ2NjNEhZWmFVcUpvbkdUcW1qMHRRY05CRDdod1RCb0pPU1NjWGo40gFLQVVfeXFMTUljVklBUTl0eTcySWVOS29wVTlXZEVWS0tXMWxVV3VtaE4tUE90RThJcmo3MjExRXp3eXI1Z3paY2ZRT3FVa1pfUGxZ?oc=5)<br><sub>三立新聞・2026-12-07（關鍵字：升格國定古蹟）<br>官方開放資料通常晚幾週才更新；若確定是新指定／登錄，可先記下，等開放資料出現後一併新增。</sub> | 2026-12-11 | — |
 
-### 新聞提到網站收錄的文資（129）
+### 新聞提到網站收錄的文資（130）
 
 建議：看新聞內容。火災、倒塌、拆除、修復完工、重新開放、升格都值得更新介紹或開放資訊；一般活動報導可略過。
 
@@ -153,7 +169,6 @@
 | 參考 | 臺中市 | [新聞提到「翁子公學校校舍暨宿舍」：翁子公學校修復落成：老校舍續教學，日式宿舍規劃客語館](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ua0Q2UE12dGROQjlSekk1QTNIcnR6b2NFejFtZHh4OGxGeU00OUtwV085dXpTZldtWGxCUlVISE41VzRRZy1QcTdxeXU2UTdsY1M2LVI3UkpwSVowVVBZblpB?oc=5)<br><sub>moonvoke.com・2026-11-21（關鍵字：歷史建築 修復 啟用）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-11-30 | — |
 | 參考 | 臺中市 | [新聞提到「翁子公學校校舍暨宿舍」：翁子公學校修復落成：老校舍續教學，日式宿舍規劃客語館｜喚月部落格](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ua0Q2UE12dGROQjlSekk1QTNIcnR6b2NFejFtZHh4OGxGeU00OUtwV085dXpTZldtWGxCUlVISE41VzRRZy1QcTdxeXU2UTdsY1M2LVI3UkpwSVowVVBZblpB?oc=5)<br><sub>moonvoke.com・2026-11-22（關鍵字：歷史建築 修復 啟用）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-07 | — |
 | 參考 | 臺中市 | [新聞提到「臺中州廳」：古蹟修復不只是保存！台中州廳活化再利用 專家交流永續經營新思維](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1laVNhOWphRThJdE8xRHBhTXFwWUJoOUhIMlFYTE9tRFV5blNtdDBmd3JmWDhScXZLM2J3bXRhRjAxakMtNXppRm12NzN6QVRVVFE?oc=5)<br><sub>蕃新聞・2026-12-04（關鍵字：古蹟 修復 完工）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-14 | — |
-| 參考 | 臺中市 | [新聞提到「臺中州廳」：台中州廳6年整修斥資6億！盧秀燕市政會議移師百年古蹟 打造文化新地標](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fU0JIY2J6elJrVmxNbDVEOHU2RUFhTHQyM2pCRFRuOC0wVG5nRG44S2Z6QlAzS1d3b2VIQ0twTjZNZ3NuNW1zSG9PMFB4OFNoRVE?oc=5)<br><sub>蕃新聞・2026-11-04（關鍵字：古蹟 修復 完工）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-11-22 | — |
 | 參考 | 臺中市 | [新聞提到「臺中州廳」：台中州廳修復亮點 郭俊沛建築師領文資專家學者參訪](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnV3diZm1ZamFxcDl0N2lkTzFfdmxqZzNOaUJRVXY5WjVOeVNpNERvS1lqZTE0Y2U4RTZZbmZRV0J2VGxLZGtoRmNjUEhtNUViMXc?oc=5)<br><sub>蕃新聞・2026-12-05（關鍵字：歷史建築 修復 啟用）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-11 | — |
 | 參考 | 臺中市 | [新聞提到「臺中州廳」：台中州廳修復亮點曝光！建築師親自導覽 專家齊探百年古蹟新生命](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLUkpnSkVnOF9OVVNGNEl3N0xTWnR2alBTY2VZR3BkeFlXUERuUTdnUkVzSlNTS2lQMEVnaS1EOURSTWpYTGpONXlaWE0yVzF2TFE?oc=5)<br><sub>蕃新聞・2026-12-04（關鍵字：古蹟 修復 完工）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-07 | — |
 | 參考 | 臺中市 | [新聞提到「臺中州廳」：台中州廳修復延續百年綠建築智慧 融合現代永續設計](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVeXAyOXpoZTdLbng4Z1VCcElIVExTRXhKLVVLNGVBSVVyM2VNYm1vZzI5TDJmcmpqdzdfbUpmdERIYTNPQVFuNTZrUFJYT2JmYXc?oc=5)<br><sub>蕃新聞・2026-11-12（關鍵字：文化資產審議 通過）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-03 | — |
@@ -175,6 +190,7 @@
 | 參考 | 臺南市 | [新聞提到「原新化街役場」：台南新化街役場古蹟餐坊｜在歷史建築裡享用排餐，順遊新化老街](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9YdDczS2t0WVozaEl6eUN6dDZwekR4UkwyTWpPTW9XSVVta0ZlUWpJeHl1cV9sMnNqOVRXTkl1NHoyT3RINTVhZVpxUThOQQ?oc=5)<br><sub>輕旅行・2026-12-10（關鍵字：古蹟 拆除）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-11 | — |
 | 參考 | 臺南市 | [新聞提到「原臺南縣知事官邸」：126年古蹟要掰了！台南「知事官邸生活館」超浪漫卻撐不住 在地人揭2致命原因](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xMzE0MmJWdVlVTDQ0MmRyanhzX2NBbWVjaUNCV3ZNc1hsWldtQ2gxMklaUGJ5SUlSWGdlWV9tcVZaczVrLVZVXy03Wnl0RFIwNG1KRlhXS0x2bmhZVHRoU0liMjQ?oc=5)<br><sub>鏡週刊Mirror Media・2026-12-13（關鍵字：古蹟 火災）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-14 | — |
 | 參考 | 臺北市 | [新聞提到「北投穀倉」：北市唯一穀倉建築古蹟「北投穀倉」啟動修復估117年底完工｜ 地方](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJRlNVRmd4V3JDN0ExanNyMlU0VHRNaDdSR1JpZU1Yc0Z6UHVKZ2pPcFo4Rmw0S18wdXJSY0U2THVIbzhTZ1hIR2ZlbXEwbG9icWxVVUl3b1NRaWZiQ01F?oc=5)<br><sub>中央社 CNA・2026-12-18（關鍵字：古蹟 修復 完工）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-19 | — |
+| 參考・新 | 臺北市 | [新聞提到「北投穀倉」：北市唯一穀倉建築直轄市定古蹟北投穀倉修復工程正式開工打造稻米文化與在地農創新亮點｜ 大媒體](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uWHljY0lVbDRIU2FuSkRqSlZmTUMzSzJ0ZXFHM1ZJZ1NyM05wNnh2Vm9vM0FuLUNHSFcyUFRoN0N2Zm5BTmZBdGxkRXQ1WEVaZjdwdEdB?oc=5)<br><sub>LINE TODAY・2026-12-20（關鍵字：歷史建築 修復 啟用）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-21 | — |
 | 參考 | 臺北市 | [新聞提到「北投穀倉」：北投穀倉古蹟修復工程開工 總經費1.4億元預計117年底完工](https://news.google.com/rss/articles/CBMi4wJBVV95cUxQSmM2UDlYYUdxazBEcUp5RXVKN0pJNFZBWWtOMWQ4OHVjTlpQNmlZbGdFY2RvV0hiNjhhN3l5Ymstdmp5SWIwWTY3X1VUaGVZemUtTzBLSTk1UXRVZ0tnQXZ4NkN2di0yUmtqWkpSQ2NjdEZraHNPS0JSSEdteWw1bVZjc2I5WVgzY3pCWDQxRUEyeUN5djAxUDNuWlJTN0VISG9BWG10TklUZWVfRzhMVUp2NmxBZndWekpNTTlwb0FndTVORnRlYUZfc3FwZWFZRWNUTFZzSGFiTUEyeUZ4N2VjWV9MbHRDZ0lIdUxZM2V5SlJBTlhIN05fNzZncVlXN3hiNktmaXdmVkdxSVB6UmpHQkVzYWtxQk1aU2NZN0pYbWNmZUZFUTFBMnp0OEx6ZW1BVnE0R0RxRk5RZVlPQWRHS1JhaEVVY29ZOEpnUXd3M3Z2R1gwX3RldzJtWVZXNnc4?oc=5)<br><sub>報新聞 Mega News・2026-12-18（關鍵字：古蹟 修復 完工）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-19 | — |
 | 參考 | 臺北市 | [新聞提到「北投穀倉」：台北北投穀倉12月17日開工修復 總經費1.4億元預計117年底完工](https://news.google.com/rss/articles/CBMixAJBVV95cUxQcmlXM2FnN2VLNmhzNnBiaWRIRGxRYzFKRjdScU1XMnZDUnRBWG1kUW1lMXNnM1hIVHNCVzNTR2twQ01LVmtWQmd3ZS1aLTBkV0NTOHk0N2ZMV2tZOFR6WDlGUGd0TG5VOEFLa3J3SEdXOUpZTEVweno2SlAwMEdBZlYwdFQ2dFM2Y3hpYmlNZUhqYU1KY3V4VWxZOGp0bjJDTjRDRDdUS05HUzVHSVFSQ0M4clhnYS02cHFTS3V4VDdWajNGLTZ1d0RWTzZNcDNscnpMbEVLRmRvVDZKV0FfTFJJWVZPTkhkeTcyYkRNMjd2dzBLemx3U200eWdtRURwZHhXSWtLdFI4ajJoY2FpSDAwMXprLXhUYUxpTXRQelZrbEhqcFRjdXVVY3BrUWg1eVd6NTQ0Y1k4eGZBRktDUm5MRlY?oc=5)<br><sub>LIFE 生活網・2026-12-18（關鍵字：歷史建築 拆除）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-19 | — |
 | 參考 | 臺北市 | [新聞提到「國父紀念館」：北捷國父紀念館、市政府站閘門檔全拆除改紅綠燈號指示- 地方](https://news.google.com/rss/articles/CBMibkFVX3lxTE1PN3RtdFdkaTZvV1U1Q1ltZzg1RFdEQjVJN1QyZWZSUGVudHBZVXFvTHBiekhIUW5ON2Z1R01oangyTUQ1U0UwYVBmX3FkTDF2b2hIa05GSkZ2VjdjVUJBZzV0cFJnZ04zWHRPel9n?oc=5)<br><sub>華視新聞網・2026-12-10（關鍵字：歷史建築 拆除）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-14 | — |
@@ -198,6 +214,7 @@
 | 參考 | 雲林縣 | [新聞提到「原北港武德殿附屬建築」：雲林北港武德殿附屬建築開工 3500萬元修復打造北港好食館](https://news.google.com/rss/articles/CBMiUkFVX3lxTE15ejRUOURrYi1SaHpvSVotMlJSc0JJWTFDdllaUlcwSUNwWGVRdjJpMG9PZm9jYlhJSHN5bjlVVFl6bXM3Q0JFX3ZTMUt2V3l2YkE?oc=5)<br><sub>蕃新聞・2026-12-04（關鍵字：登錄歷史建築）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-07 | — |
 | 參考 | 雲林縣 | [新聞提到「稅務局(原稅捐稽徵處)職務宿舍」：歷史建築稅務局職務宿舍修復打造國際藝術村 為斗六注入文化新活力](https://news.google.com/rss/articles/CBMivANBVV95cUxPMnZnVUhaV2d6NEdnSHRJdlA2ZHZoZzlNd2VkZUtnNUtETEFSanF5ek9PcWhQb3NfNW5RYTBub21QaHpBbk5PYllXR0NCMDZxNEplOGZXcTJKYkhFUWZnRlNkdDNOQW9CNXJ1LURYSzBIY2hzZmZadHhDLVI1a0tqeTdiT28zSzA1aVYweU9jV3FScU9xOHRXNWFaT1RsakYxN2JNWUFMSVZkVVYwaFZLLUgweUFtM0p2UmNxZ21NM0N5T3FGSkpLS0ZZa1N4MEhMVm9Da0tHRi1UbUlNYUxYeEJuQWZaWTNhcVI2T3hwRXd2czRqNVd5dnU0dksyRDZoRk9BUG11RXZmNERBVFNOSkpOZGNfUGZsQ290T3hGUmhJelhxT2xiRjVEc3RJMmRlQlRtSllxOWRvNEYtYXNqdE1FTGE5ZkpCRFFZODg4S1c5VFpuc05hSUpsd2FUOGZtUlVkNXBNUlVGN0hLcmJpNXAxQVdDLVJINTRSbnA3aDhqY3hRdlRkRmplZ0ZLUTgyRjh2YWFmN0RISUNpcXNURjRZWGJLREFCWXh3MmgzTUxmelhTdkNPRjJjMzk?oc=5)<br><sub>Yahoo新聞・2026-12-16（關鍵字：歷史建築 拆除）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-19 | — |
 | 參考 | 雲林縣 | [新聞提到「稅務局(原稅捐稽徵處)職務宿舍」：雲林縣政府修復稅務局宿舍 為斗六注入新的文化活力 打造國際藝術村](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtTWFxZFl2emV5Z0xNOHZmWS1NcUQ3ck83N2FzUnNxU09rUVVXWVBKejh3RjdRSDJFUzc3a1VFUW5nU2pBWDAzZGhKQmpmWXZubEE?oc=5)<br><sub>蕃新聞・2026-12-15（關鍵字：歷史建築 拆除）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-19 | — |
+| 參考・新 | 雲林縣 | [新聞提到「虎尾糖廠鐵橋」：虎尾糖廠鐵橋啟動修復 1887年英製鋼桁架重現歷史](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QQjZtOWIwTlRPeWVTVDNQWXVrRXJDMUdVS3dLd29XOVdFbklzcUxZck5qd2d5YjYyUlVGUnFUVWdTaDFac0ppRk95eUJGVm94WUxxSkJDRjhmaUhxUG1OSdIBZkFVX3lxTFAtVE1TTDdmLUFrZE4yNHB3MHRwN0V1VzdfZnAtOE9qUklRVHlQeHM4NWRZcjdFaHppZC11UlB0dEFhdzU4bnBEY2pLR0F3M3BNZ2JGQk5PREN2eHRaR25sSHp2NXBPZw?oc=5)<br><sub>大紀元・2026-12-05（關鍵字：歷史建築 修復 啟用）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-21 | — |
 | 參考 | 雲林縣 | [新聞提到「虎尾糖廠鐵橋」：虎尾糖廠鐵橋啟動修復 英日鋼構建材印記見證歷史](https://news.google.com/rss/articles/CBMi0AJBVV95cUxONnZvY3dyMFRDQ3o4ZHZ6NURhcG13NE83VlpYbHB5aUlENXNSUTFjWXhSd0lGaXdyRXB4T21iS3ZwM0c1eXJtNUIxSDdhOC12UUVfalFrZVhtZ1AyVWQ5UE1iZEpBVXVFeWRGdk5pM3JfNzUtZkJxRjhDelVZRDZJQi14bFU4UFYxcVVjT19mVlpJQVdrRHF2bG9SUDdFc2JmWXYwU2FjbGdlR2tBV2Z5cEdZT3NEXzRMZDdJc3VzbWZHX0cxcGI3OEVlVEl0SVI2WlNvekIwWmhYWXUzX252el8zRXhoUDNVZ1Z3bHlsb3hzanE3YmhCeDNtZFYtaFFac1hGRFNFeVFlbGphTnV2d2pyTkVBTzUybnEwbUJhTWNUdWhIUHV4SXdHYmtaRFVmcUJGcFRVb3dreF9OYTAxcC03X0hidDNzaWZ4dEVYNHM?oc=5)<br><sub>LIFE 生活網・2026-12-04（關鍵字：古蹟 修復 完工）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-07 | — |
 | 參考 | 雲林縣 | [新聞提到「虎尾糖廠鐵橋」：虎尾糖廠鐵橋啟動修復 英日鋼構建材印記見證歷史 ｜ 中廣新聞網](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0R2dLczVJeHJqa1pFc0xCOGI0Zm0zM2RPWWJIZWd4QURKN3dPc2M2eGlBbzVmLTJQb0pjV1c5S0wwcWt1YjlkTzVTUkhYa254NGtpblJB?oc=5)<br><sub>LINE TODAY・2026-12-04（關鍵字：歷史建築 修復 啟用）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-14 | — |
 | 參考 | 雲林縣 | [新聞提到「虎尾糖廠鐵橋」：虎尾糖廠鐵橋斥資2000萬緊急搶修 驚現1887年清代英國鋼構件、雲林縣府將爭取國定古蹟](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlNks3YnJOazJCQzJFbmFldGh3d1pQbmtCLS1CWE4tRU0zN3oxcHhKWGJDTHhYTnltU09WanBHcXRKSkZSUTZqOHFKek02V1pqRU52UTY3QQ?oc=5)<br><sub>觀傳媒・2026-12-04（關鍵字：升格國定古蹟）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-07 | — |
@@ -206,6 +223,8 @@
 | 參考 | 雲林縣 | [新聞提到「虎尾糖廠鐵橋」：雲林縣定古蹟虎尾糖廠鐵橋開工修復串聯虎尾文化廊帶再現風華- 社會新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMi1hTVRuQTBvZEw4WElTTzRoZ2JsdmZmQWVHN2E2VTU5am80NEllclFhMmF2VXc0WF93d0hkLU9uSFgxWDVlQWJBYTlEaHl6akJJZ1VBN1RCY3JTYkRnOHRqYVpoOFh4YjZ1MlpkVHgwRG9ZeXFxM1ZqTjVWX3BfczJHLWNsbGVSWWppYWIzTQ?oc=5)<br><sub>PChome Online 新聞・2026-12-04（關鍵字：古蹟 修復 完工）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-07 | — |
 | 參考 | 雲林縣 | [新聞提到「虎尾糖廠鐵橋」：雲林虎尾糖廠鐵橋啟動修復 英、日鋼構建材印記見證歷史！](https://news.google.com/rss/articles/CBMia0FVX3lxTFAwejVpYlBXcDk3a3V5U3pKeV9FT0JmT0ZveDdfREQ4T2d5LS1yQ2ZkNWludTVOYnlBVjAySTNjUjd6b0hvOVBBcEwxNHRfdXdlWmdpZ0tETW5BbkRUeGRrdEN3aEhyNzBsLTE0?oc=5)<br><sub>台灣華報・2026-12-04（關鍵字：歷史建築 修復 啟用）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-11 | — |
 
-## 已解決（1）
+## 已解決（3）
 
-- 連結連續 8 次連不上：scft.taoyuancf.org.tw/
+- 連結本次未能確認：gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=BASIN&filetyp…
+- 連結本次未能確認：gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=RIVERLIN&file…
+- 新聞提到「臺中州廳」：台中州廳6年整修斥資6億！盧秀燕市政會議移師百年古蹟 打造文化新地標

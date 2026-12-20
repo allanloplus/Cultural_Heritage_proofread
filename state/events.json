@@ -280,20 +280,6 @@
 "detected": "2026-11-22"
 },
 {
-"key": "cb34e81668a9",
-"check": "NEWS-SITE",
-"sev": "info",
-"site": "ch2",
-"city": "taichung-city",
-"item": "xi-zhouting",
-"name": "臺中州廳",
-"title": "新聞提到「臺中州廳」：台中州廳6年整修斥資6億！盧秀燕市政會議移師百年古蹟 打造文化新地標",
-"detail": "蕃新聞・2026-11-04（關鍵字：古蹟 修復 完工）\n請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。",
-"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fU0JIY2J6elJrVmxNbDVEOHU2RUFhTHQyM2pCRFRuOC0wVG5nRG44S2Z6QlAzS1d3b2VIQ0twTjZNZ3NuNW1zSG9PMFB4OFNoRVE?oc=5",
-"date": "2026-11-04",
-"detected": "2026-11-22"
-},
-{
 "key": "3976ca239006",
 "dsha": "8ed539b7",
 "check": "NEWS-SITE",
@@ -2026,5 +2012,35 @@
 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56OWlXN2tOUGdzYWhWR3gzZmw1RHRFZ3Bkbk81TkdGWkdRa2t4NjlCLXAyNUNEV1ppSXhtOWU3c3VlajJ3dURnQVY5X084ZXVnM1E?oc=5",
 "date": "2026-12-17",
 "detected": "2026-12-19"
+},
+{
+"key": "60339dfc6b94",
+"dsha": "f9aa3c7c",
+"check": "NEWS-SITE",
+"sev": "info",
+"site": "ch2",
+"city": "taipei-city",
+"item": "beitou-gucang",
+"name": "北投穀倉",
+"title": "新聞提到「北投穀倉」：北市唯一穀倉建築直轄市定古蹟北投穀倉修復工程正式開工打造稻米文化與在地農創新亮點| 大媒體",
+"detail": "LINE TODAY・2026-12-20（關鍵字：歷史建築 修復 啟用）\n請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uWHljY0lVbDRIU2FuSkRqSlZmTUMzSzJ0ZXFHM1ZJZ1NyM05wNnh2Vm9vM0FuLUNHSFcyUFRoN0N2Zm5BTmZBdGxkRXQ1WEVaZjdwdEdB?oc=5",
+"date": "2026-12-20",
+"detected": "2026-12-21"
+},
+{
+"key": "332e39a3cae2",
+"dsha": "7d338ed9",
+"check": "NEWS-SITE",
+"sev": "info",
+"site": "ch1",
+"city": "yunlin-county",
+"item": "huwei-tangchangtieqiao",
+"name": "虎尾糖廠鐵橋",
+"title": "新聞提到「虎尾糖廠鐵橋」：虎尾糖廠鐵橋啟動修復 1887年英製鋼桁架重現歷史",
+"detail": "大紀元・2026-12-05（關鍵字：歷史建築 修復 啟用）\n請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QQjZtOWIwTlRPeWVTVDNQWXVrRXJDMUdVS3dLd29XOVdFbklzcUxZck5qd2d5YjYyUlVGUnFUVWdTaDFac0ppRk95eUJGVm94WUxxSkJDRjhmaUhxUG1OSdIBZkFVX3lxTFAtVE1TTDdmLUFrZE4yNHB3MHRwN0V1VzdfZnAtOE9qUklRVHlQeHM4NWRZcjdFaHppZC11UlB0dEFhdzU4bnBEY2pLR0F3M3BNZ2JGQk5PREN2eHRaR25sSHp2NXBPZw?oc=5",
+"date": "2026-12-05",
+"detected": "2026-12-21"
 }
 ]
