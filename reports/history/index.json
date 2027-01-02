@@ -160,5 +160,17 @@
   "new": 21,
   "resolved": 23,
   "overdue": 0
+ },
+ {
+  "date": "2027-01-02",
+  "level": "monthly",
+  "total": 135,
+  "high": 3,
+  "medium": 7,
+  "low": 4,
+  "info": 121,
+  "new": 15,
+  "resolved": 15,
+  "overdue": 0
  }
 ]
