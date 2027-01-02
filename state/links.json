@@ -21532,14 +21532,6 @@
 "n": "",
 "final": ""
 },
-"https://data.boch.gov.tw/upload/sync/464706b7-4437-4d7f-9f71-68fe1b1fe794/代表圖像_四四南村_20220613.jpeg": {
-"f": 0,
-"s": "ok",
-"c": 200,
-"t": "2027-01-02",
-"n": "",
-"final": ""
-},
 "https://data.boch.gov.tw/upload/sync/466dbc9e-1d99-45eb-a533-db5b0e8d4085/代表圖像_懷寧街96號店屋_20221024.jpeg": {
 "f": 0,
 "s": "ok",
@@ -24884,7 +24876,7 @@
 "n": "",
 "final": ""
 },
-"https://scweb.cwa.gov.tw/zh-tw/DisasterList/list": {
+"https://data.boch.gov.tw/upload/representImageFile/2026-12-18/cdc458b7-3f50-4796-878f-a931ca8069b2/Tarna’uwan知本納骨塔-代表圖像.jpg": {
 "f": 0,
 "s": "ok",
 "c": 200,
@@ -24892,130 +24884,7 @@
 "n": "",
 "final": ""
 },
-"https://scweb.cwa.gov.tw/zh-tw/page/disaster/5": {
-"f": 0,
-"s": "ok",
-"c": 200,
-"t": "2027-01-02",
-"n": "",
-"final": ""
-},
-"https://nv2.npa.gov.tw/NM107-604Client/": {
-"f": 0,
-"s": "ok",
-"c": 200,
-"t": "2027-01-02",
-"n": "",
-"final": "https://nv2.npa.gov.tw/NM107-604Client/nV01A01Q_01_Action.do?mode=query&method=doList"
-},
-"https://www.ysnp.gov.tw/Trail/Status": {
-"f": 1,
-"ff": "2027-01-02",
-"s": "unsure",
-"c": 0,
-"t": "2027-01-02",
-"n": "ConnectionResetError: [Errno 104] Connection reset by peer",
-"final": ""
-},
-"https://recreation.forest.gov.tw/Trail/RT?tr_id=207": {
-"f": 0,
-"s": "ok",
-"c": 200,
-"t": "2027-01-02",
-"n": "",
-"final": ""
-},
-"https://www.ysnp.gov.tw/StaticPage/AncientRoad1": {
-"f": 1,
-"ff": "2027-01-02",
-"s": "unsure",
-"c": 0,
-"t": "2027-01-02",
-"n": "ConnectionResetError: [Errno 104] Connection reset by peer",
-"final": ""
-},
-"https://recreation.forest.gov.tw/Trail/": {
-"f": 1,
-"ff": "2027-01-02",
-"s": "unsure",
-"c": 403,
-"t": "2027-01-02",
-"n": "HTTP 403",
-"final": ""
-},
-"https://recreation.forest.gov.tw/Trail/RT?tr_id=024": {
-"f": 0,
-"s": "ok",
-"c": 200,
-"t": "2027-01-02",
-"n": "",
-"final": ""
-},
-"https://recreation.forest.gov.tw/Trail/RT?tr_id=026": {
-"f": 0,
-"s": "ok",
-"c": 200,
-"t": "2027-01-02",
-"n": "",
-"final": ""
-},
-"https://data.gov.tw/dataset/41653": {
-"f": 0,
-"s": "ok",
-"c": 200,
-"t": "2027-01-02",
-"n": "",
-"final": ""
-},
-"https://recreation.forest.gov.tw/Trail/RT?tr_id=122": {
-"f": 0,
-"s": "ok",
-"c": 200,
-"t": "2027-01-02",
-"n": "",
-"final": ""
-},
-"https://recreation.forest.gov.tw/Trail/RT?tr_id=170": {
-"f": 0,
-"s": "ok",
-"c": 200,
-"t": "2027-01-02",
-"n": "",
-"final": ""
-},
-"https://recreation.forest.gov.tw/Trail/RT?tr_id=154": {
-"f": 0,
-"s": "ok",
-"c": 200,
-"t": "2027-01-02",
-"n": "",
-"final": ""
-},
-"https://data.gov.tw/dataset/166817": {
-"f": 0,
-"s": "ok",
-"c": 200,
-"t": "2027-01-02",
-"n": "",
-"final": ""
-},
-"https://recreation.forest.gov.tw/Trail/RT?tr_id=066": {
-"f": 0,
-"s": "ok",
-"c": 200,
-"t": "2027-01-02",
-"n": "",
-"final": ""
-},
-"https://recreation.forest.gov.tw/Trail/RT?tr_id=064": {
-"f": 0,
-"s": "ok",
-"c": 200,
-"t": "2027-01-02",
-"n": "",
-"final": ""
-},
-"https://hike.taiwan.gov.tw/": {
+"https://data.boch.gov.tw/upload/sync/96e47dfd-5982-4034-90d4-694da6b3940f/66C7BB4C-373A-4C62-A32E-DF58FB0536D2.jpg": {
 "f": 0,
 "s": "ok",
 "c": 200,
