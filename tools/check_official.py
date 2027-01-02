@@ -135,9 +135,19 @@ def run(ctx):
         for c, s in lst:
             if cid not in T:
                 if t_ok:
-                    F.append(finding("OFF-GONE", "high", c.site["id"], "官方開放資料已經沒有「%s」" % s["name"],
-                                     "文資局開放資料找不到案號 %s。可能已廢止、撤銷，或併入其他案件。請到國家文化資產網確認後，決定是否下架或加註。" % cid,
-                                     c.slug, s["id"], s["name"], s.get("url")))
+                    # 官方有時會把同一處文資改編新案號（登錄日期不變）：同縣市有同名的新案號，就提示改用新案號
+                    moved = [k2 for k2, (_, y) in T.items() if k2 not in site_ids and same_name(y["caseName"], s["name"])
+                             and any(v in _variants(c.name) for v in _cities_of(y))]
+                    if moved:
+                        y = T[moved[0]][1]
+                        F.append(finding("OFF-RENUM", "high", c.site["id"], "「%s」的官方案號改了" % s["name"],
+                                         "舊案號 %s 已不在開放資料，官方另有同名的新案號 %s（登錄日期 %s）。請把 sites-official.json 的 caseId、url 改成新案號，並核對代表圖與座標。"
+                                         % (cid, moved[0], min([(z.get("registerDate") or "")[:10] for z in y.get("announcementList") or [] if z.get("registerDate")] or ["不明"])),
+                                         c.slug, s["id"], s["name"], (y.get("caseUrl") or "").replace("http://", "https://")))
+                    else:
+                        F.append(finding("OFF-GONE", "high", c.site["id"], "官方開放資料已經沒有「%s」" % s["name"],
+                                         "文資局開放資料找不到案號 %s。可能已廢止、撤銷，或併入其他案件。請到國家文化資產網確認後，決定是否下架或加註。" % cid,
+                                         c.slug, s["id"], s["name"], s.get("url")))
                 continue
             kind, x = T[cid]
             n_cmp += 1

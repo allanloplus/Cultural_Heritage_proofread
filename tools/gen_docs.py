@@ -4,7 +4,7 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import ROOT, cfg
 
-SEV_NOTE = {"OFF-NEW": "高", "OFF-GONE": "高", "OFF-ANN": "中（廢止為高）", "OFF-FIELD": "類別＝高；名稱、開放時間、所有權、官方頁網址＝中；地址、座標、代表圖＝低",
+SEV_NOTE = {"OFF-NEW": "高", "OFF-GONE": "高", "OFF-RENUM": "高", "OFF-ANN": "中（廢止為高）", "OFF-FIELD": "類別＝高；名稱、開放時間、所有權、官方頁網址＝中；地址、座標、代表圖＝低",
             "ICH-NEW": "中", "ICH-GONE": "高", "ANT-LEVEL": "高", "ANT-GONE": "低", "ANT-NEW": "低", "LNK-BROKEN": "重點網站＝高；其他＝中", "LNK-REDIRECT": "低（官方頁網址不同＝中）",
             "LNK-COMMONS": "高", "LNK-OFFIMG": "低", "LNK-UNSURE": "參考", "INT-CONTENT": "高", "INT-IMG": "中", "INT-AUDIO": "中（缺單一景點語音＝低）", "INT-REF": "中", "INT-BUILD": "高", "INT-COUNT": "低",
             "INT-DEEPLINK": "中", "INT-STALE": "中", "INT-PII": "中", "LIVE-DOWN": "高", "LIVE-DRIFT": "中", "LIVE-CERT": "中（7 天內到期＝高）", "NEWS-SITE": "參考", "NEWS-NEW": "參考",

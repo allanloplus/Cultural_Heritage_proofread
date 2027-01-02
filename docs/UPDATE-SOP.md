@@ -53,6 +53,19 @@
 7. 依序重建姊妹站資料：文資達人訪查 build_index.py → 地圖集 build_sites.py → 鐵道版 build.py → 鄉鎮卡 build.py → 海拔版 build.py。
 8. 各 repo 開 PR 合併到 main；第二網站的縣市先合併 Cultural_Heritage2，再合併 Cultural_Heritage。合併後確認 GitHub Pages 部署成功。
 
+### 官方改編新案號　`OFF-RENUM`
+
+- 優先度：高
+- 建議：同一處文資的舊案號從開放資料消失，官方另有同名的新案號。多半是官方系統重新編號，登錄日期不變；改用新案號即可，不需要下架。
+
+更新步驟：
+
+1. 到國家文化資產網打開新案號的頁面，確認是同一處文資（名稱、地址、登錄日期相同）。
+2. 修改該縣市 data/sites-official.json 這筆的 caseId 與 url，並依新紀錄核對 officialImg、lat、lng、ownership；座標有變時 sites-content.json 的 lat、lng 一併改。
+3. 在主網站執行 python3 tools/build_data.py（重新產生各縣市 js/data.js），再執行 python3 tools/build_search.py（全站搜尋索引）。
+4. 座標有變時依序重建姊妹站資料。
+5. 開 PR 合併；第二網站的縣市先合併 Cultural_Heritage2，再合併 Cultural_Heritage。
+
 ### 官方新公告　`OFF-ANN`
 
 - 優先度：中（廢止為高）
