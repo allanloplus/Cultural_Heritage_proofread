@@ -1,5 +1,72 @@
 [
  {
+  "id": "2027-01-02",
+  "date": "2027-01-02",
+  "title": "每月完整檢測後的修正：四四南村新案號、新增知本納骨塔與雙連社神將陣頭",
+  "by": "Allan 指示，Claude 執行",
+  "summary": "12/21 到 1/2 的健檢陸續列出 14 項。最嚴重的「四四南村官方已無此筆」查證後是官方改編了新案號；其餘是官方新登錄的文資、古物，以及開放時間、公告異動。",
+  "before": {
+   "high": 3,
+   "medium": 7,
+   "low": 4
+  },
+  "after": null,
+  "items": [
+   "四四南村：官方改編新案號 20261222000004（登錄日期仍是 2003-12-23），官方頁連結、代表圖、座標改用新紀錄",
+   "新增有形文資：臺東縣「Tarna’uwan知本納骨塔」（2026-12-17 登錄），全臺 3,038 → 3,039 處",
+   "新增無形文資：臺北市「台北雙連社神將陣頭」（2026-12-24 登錄），全臺 627 → 628 項",
+   "新增古物 2 件：艋舺青山宮「以荅神休」匾、「神靈昭著」匾，全臺 562 → 564 件",
+   "董允耀洋樓開放時間依官方補上休館日與參觀時段",
+   "姊妹站重建同步：文資達人訪查、鐵道、鄉鎮卡、海拔版、地圖集；地圖集的斷層、土石流、崩塌重算",
+   "檢測程式：官方改編新案號時，改報「官方案號改了」並附新案號，不再報成「官方已無此筆」",
+   "例外清單加入 7 筆：3 則沒有說明的公告（東大路警察宿舍、汀甫圳渡槽、恆春古城）、恆春古城的地址欄、未公開展示的鄭用錫父母誥命、2 塊已加入網站的青山宮古匾"
+  ],
+  "prs": [
+   {
+    "repo": "Cultural_Heritage2",
+    "number": 22,
+    "url": "https://github.com/allanloplus/Cultural_Heritage2/pull/22"
+   },
+   {
+    "repo": "Cultural_Heritage",
+    "number": 47,
+    "url": "https://github.com/allanloplus/Cultural_Heritage/pull/47"
+   },
+   {
+    "repo": "Cultural_Heritage_Master",
+    "number": 16,
+    "url": "https://github.com/allanloplus/Cultural_Heritage_Master/pull/16"
+   },
+   {
+    "repo": "Cultural_Rail",
+    "number": 10,
+    "url": "https://github.com/allanloplus/Cultural_Rail/pull/10"
+   },
+   {
+    "repo": "Cultural_Town",
+    "number": 7,
+    "url": "https://github.com/allanloplus/Cultural_Town/pull/7"
+   },
+   {
+    "repo": "Cultural_Ascent",
+    "number": 9,
+    "url": "https://github.com/allanloplus/Cultural_Ascent/pull/9"
+   },
+   {
+    "repo": "Cultural_Atlas",
+    "number": 17,
+    "url": "https://github.com/allanloplus/Cultural_Atlas/pull/17"
+   }
+  ],
+  "notes": [
+   "知本納骨塔的內容只依文資局開放資料撰寫，提到日治遷葬與反遷葬行動的部分保持中立；目前沒有照片",
+   "2 件青山宮古匾官方資料沒有登錄日期，網站登錄日期欄留空",
+   "地圖集的淹水潛勢：水利署圖資站連續第二次全部斷線，沿用 2026-11-15 的結果；新增或座標更新的 9 處淹水欄位暫列為 0",
+   "海拔版 README 裡 2 個水利署圖資下載連結（gic.wra.gov.tw）已連續 5 次連不上，可能和淹水圖資同樣是水利署伺服器擋自動連線，請用瀏覽器確認",
+   "新聞線索沒有逐則閱讀"
+  ]
+ },
+ {
   "id": "2026-12-19c",
   "date": "2026-12-19",
   "title": "依 Allan 人工確認處理 2 個連不上的連結",
