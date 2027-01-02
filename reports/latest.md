@@ -1,6 +1,6 @@
 # 文資網站健檢報告　2027-01-02
 
-- 檢測等級：每週｜執行項目：official、integrity、live、links、news、system｜耗時 354 秒
+- 檢測等級：每週｜執行項目：official、integrity、live、links、news、system｜耗時 371 秒
 - 範圍：22 個縣市、3,039 處有形文化資產、628 項無形文化資產、564 件古物、11,334 個不重複網址
 - 網頁版報告（可篩選）：`index.html`｜試算表：`reports/latest.csv`
 
@@ -10,16 +10,16 @@
 |---|---|---|
 | 高 | 0 | 7 天內 |
 | 中 | 2 | 30 天內 |
-| 低 | 1 | 90 天內 |
+| 低 | 0 | 90 天內 |
 | 參考 | 125 | 看過即可 |
 
-本次新發現 8 項｜已解決 9 項｜逾期 0 項｜列為例外 24 項
+本次新發現 0 項｜已解決 1 項｜逾期 0 項｜列為例外 24 項
 
 ## 各網站
 
 | 網站 | 狀態 | 高 | 中 | 低 | 參考 |
 |---|---|---|---|---|---|
-| [文資知識網站（第一網站）](https://cultural.123hi.org/) | 良好 | 0 | 0 | 1 | 36 |
+| [文資知識網站（第一網站）](https://cultural.123hi.org/) | 良好 | 0 | 0 | 0 | 36 |
 | [文資知識網站（第二網站）](https://cultural2.123hi.org/) | 良好 | 0 | 0 | 0 | 76 |
 | [文資達人訪查](https://cultural-visit.123hi.org/) | 良好 | 0 | 0 | 0 | 0 |
 | [文資地圖集](https://cultural-atlas.123hi.org/) | 良好 | 0 | 0 | 0 | 0 |
@@ -62,24 +62,6 @@
 | 參考 | 宜蘭縣 | [對方擋自動檢查，需人工確認：www.moc.gov.tw/en/information_108_75034.html](https://www.moc.gov.tw/en/information_108_75034.html)<br><sub>HTTP 403。這類回應代表網站拒絕自動程式，不代表網頁不存在；請偶爾用瀏覽器打開確認。<br>出現在：yilan-county/data/eras.json：sources.url</sub> | 2026-12-11 | — |
 
 
-## 內部一致性（1）
-
-資料之間對不對得起來、照片與語音檔在不在、網頁資料是否重新產生、姊妹站資料是否過期、有沒有不該出現的個資。
-
-### 入口頁數量與實際不符（1）
-
-建議：新增或移除文資後，入口頁卡片與 README 的數字要跟著改。
-
-更新方法：
-
-1. 修改主網站 assets/js/cities.js 該縣市的 desc，以及 README 的數量。
-2. 各 repo 開 PR 合併到 main；第二網站的縣市先合併 Cultural_Heritage2，再合併 Cultural_Heritage。合併後確認 GitHub Pages 部署成功。
-
-| 優先度 | 縣市 | 內容 | 首次發現 | 期限 |
-|---|---|---|---|---|
-| 低・新 | 臺北市 | 入口頁寫 臺北市 有 30 項無形文化資產，實際是 31<br><sub>請更新 assets/js/cities.js 的 desc（README 的數字也一併檢查）。</sub> | 2027-01-02 | 2027-04-02 |
-
-
 ## 新聞線索（123）
 
 近期新聞標題是否提到網站收錄的文資，或出現新的指定、登錄。只是線索，要看過內容才能判斷。
@@ -94,13 +76,13 @@
 
 | 優先度 | 縣市 | 內容 | 首次發現 | 期限 |
 |---|---|---|---|---|
-| 參考・新 |  | [可能有新的指定或登錄：6407 相互 - 竹市校園文資再添新成員新竹國小禮堂及星花水池登錄為歷史建築- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVWjYwV0pOa3V5UXNIaVBUUUNtOWpqelJsT0hEOTB2RjFlbEtzQV82cFR3LXRUUUg1Uy1nRzNXMC1FeVhkYXdSWF9JMXJjck9STlJzMm51ZW4?oc=5)<br><sub>CMoney・2027-01-01（關鍵字：登錄歷史建築）<br>官方開放資料通常晚幾週才更新；若確定是新指定／登錄，可先記下，等開放資料出現後一併新增。</sub> | 2027-01-02 | — |
+| 參考 |  | [可能有新的指定或登錄：6407 相互 - 竹市校園文資再添新成員新竹國小禮堂及星花水池登錄為歷史建築- 股市爆料同學會](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVWjYwV0pOa3V5UXNIaVBUUUNtOWpqelJsT0hEOTB2RjFlbEtzQV82cFR3LXRUUUg1Uy1nRzNXMC1FeVhkYXdSWF9JMXJjck9STlJzMm51ZW4?oc=5)<br><sub>CMoney・2027-01-01（關鍵字：登錄歷史建築）<br>官方開放資料通常晚幾週才更新；若確定是新指定／登錄，可先記下，等開放資料出現後一併新增。</sub> | 2027-01-02 | — |
 | 參考 |  | [可能有新的指定或登錄：保存葉金萬派木工藝與蘇派交趾陶 苗栗「西湖天福宮」登錄歷史建築](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLZHF3U3BJdHFsRWFZNnJBVVB6V2FXd3BKRnVUb0dZWlFMaFVGUmdYdWZsOEdCdXk3VFV5MlRCSFlFT3lPbHZ0YUxuNkJ2ak14?oc=5)<br><sub>客新聞 HakkaNews・2026-12-23（關鍵字：登錄歷史建築）<br>官方開放資料通常晚幾週才更新；若確定是新指定／登錄，可先記下，等開放資料出現後一併新增。</sub> | 2026-12-28 | — |
-| 參考・新 |  | [可能有新的指定或登錄：新竹國小文資數量豐富 禮堂、星花水池登錄為歷史建築](https://news.google.com/rss/articles/CBMibkFVX3lxTE1HeEFSUzJ6Wjh5ZFo2ZEROdElWMFh4eXRhbXpuaTFnMkhuNFVzN0JPWEF4M1Vsd0szcnlLZkw2OTRHWllYbHkxaldYTmZJMVpkTjM1WV9oRUNsdzU0NTFDdmdISHcxN0t4UDlPQzZB?oc=5)<br><sub>中時新聞網・2027-01-02（關鍵字：歷史建築 修復 啟用）<br>官方開放資料通常晚幾週才更新；若確定是新指定／登錄，可先記下，等開放資料出現後一併新增。</sub> | 2027-01-02 | — |
-| 參考・新 |  | [可能有新的指定或登錄：新竹國小禮堂、星花水池登錄歷史建築！高虹安：守護百年教育記憶](https://news.google.com/rss/articles/CBMijwNBVV95cUxNd044VEZmenZXanBheDRRWmRSRnVCSGc4aUJMOUN5d2Q4dndwellKV2J4MVRqZExYWU5HYXlCRmJoWjhXV1RWZTFSVUtzdkFleHBldHRRYkY1S3dGZHNOWGdvQlFPS3VKU0dxZXViZGdXWHhVRXVLRFRIQkdwSF83UUdldlpudDc0U2E2aXB1cl9Ud0xkclZyS1UzekxuQkhoN3VOU0ZTamxRLWZkVEYycDBXbHBrRHZYSlBUMnhDcjZsRHg2MC0tLVNYcHlLbk8xN0xJSG1SanFLYmVoT01vWVkxbG42ay1OOWJ2cGxkYkNPSmF5RWdRTTlIUFRjZkl2dUFlNlU5Q19iX2RpY1ppUUZJTmZWR1B3Z2FIbFZJalVyMWQ1STJYLVhZdkRVZElHbkxwanV5UUh4STFGTmowTzZ6SEFTQlpOclhJd01Jc0xIWE11NXV1bk9ncTd6aTV1ZzBIcXFKR1FUN2FfdkdEUjZYa3RPaVVVX3kzYTczcEVWbzlxWlhITFR4S3BjcUk?oc=5)<br><sub>LIFE 生活網・2027-01-02（關鍵字：歷史建築 修復 啟用）<br>官方開放資料通常晚幾週才更新；若確定是新指定／登錄，可先記下，等開放資料出現後一併新增。</sub> | 2027-01-02 | — |
-| 參考・新 |  | [可能有新的指定或登錄：新竹國小禮堂與星花水池登錄歷史建築](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YRWhTa2l2R2c4SWRXQXBpdHE1TUVOMlBGYTF3SWVaOGFkb3R5cXhCRjRvZEJROFhONEJxbVBvdXNnQXZPdTlTNENxQUlET05zamc?oc=5)<br><sub>蕃新聞・2027-01-02（關鍵字：登錄歷史建築）<br>官方開放資料通常晚幾週才更新；若確定是新指定／登錄，可先記下，等開放資料出現後一併新增。</sub> | 2027-01-02 | — |
+| 參考 |  | [可能有新的指定或登錄：新竹國小文資數量豐富 禮堂、星花水池登錄為歷史建築](https://news.google.com/rss/articles/CBMibkFVX3lxTE1HeEFSUzJ6Wjh5ZFo2ZEROdElWMFh4eXRhbXpuaTFnMkhuNFVzN0JPWEF4M1Vsd0szcnlLZkw2OTRHWllYbHkxaldYTmZJMVpkTjM1WV9oRUNsdzU0NTFDdmdISHcxN0t4UDlPQzZB?oc=5)<br><sub>中時新聞網・2027-01-02（關鍵字：歷史建築 修復 啟用）<br>官方開放資料通常晚幾週才更新；若確定是新指定／登錄，可先記下，等開放資料出現後一併新增。</sub> | 2027-01-02 | — |
+| 參考 |  | [可能有新的指定或登錄：新竹國小禮堂、星花水池登錄歷史建築！高虹安：守護百年教育記憶](https://news.google.com/rss/articles/CBMijwNBVV95cUxNd044VEZmenZXanBheDRRWmRSRnVCSGc4aUJMOUN5d2Q4dndwellKV2J4MVRqZExYWU5HYXlCRmJoWjhXV1RWZTFSVUtzdkFleHBldHRRYkY1S3dGZHNOWGdvQlFPS3VKU0dxZXViZGdXWHhVRXVLRFRIQkdwSF83UUdldlpudDc0U2E2aXB1cl9Ud0xkclZyS1UzekxuQkhoN3VOU0ZTamxRLWZkVEYycDBXbHBrRHZYSlBUMnhDcjZsRHg2MC0tLVNYcHlLbk8xN0xJSG1SanFLYmVoT01vWVkxbG42ay1OOWJ2cGxkYkNPSmF5RWdRTTlIUFRjZkl2dUFlNlU5Q19iX2RpY1ppUUZJTmZWR1B3Z2FIbFZJalVyMWQ1STJYLVhZdkRVZElHbkxwanV5UUh4STFGTmowTzZ6SEFTQlpOclhJd01Jc0xIWE11NXV1bk9ncTd6aTV1ZzBIcXFKR1FUN2FfdkdEUjZYa3RPaVVVX3kzYTczcEVWbzlxWlhITFR4S3BjcUk?oc=5)<br><sub>LIFE 生活網・2027-01-02（關鍵字：歷史建築 修復 啟用）<br>官方開放資料通常晚幾週才更新；若確定是新指定／登錄，可先記下，等開放資料出現後一併新增。</sub> | 2027-01-02 | — |
+| 參考 |  | [可能有新的指定或登錄：新竹國小禮堂與星花水池登錄歷史建築](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YRWhTa2l2R2c4SWRXQXBpdHE1TUVOMlBGYTF3SWVaOGFkb3R5cXhCRjRvZEJROFhONEJxbVBvdXNnQXZPdTlTNENxQUlET05zamc?oc=5)<br><sub>蕃新聞・2027-01-02（關鍵字：登錄歷史建築）<br>官方開放資料通常晚幾週才更新；若確定是新指定／登錄，可先記下，等開放資料出現後一併新增。</sub> | 2027-01-02 | — |
 | 參考 |  | [可能有新的指定或登錄：竹市校園文資再添新成員 新竹國小禮堂及星花水池登錄為歷史建築](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUTzFUY1dZNXE0bG1IMzk4T0xKOVNPR0NpTkxKUWc0YUl3ZG5DVmRlY0lhVkVMNzREeG94YldOeTBlV1owMTU3d1pUZ2ctVHBW0gFWQVVfeXFMTk1nMnBmTk1iOTFGRmhDb1lNSVZTZDNmY1N1TTRJckNuVFlLd2V4Yno3MTNHcV9ucFgzcDJLbVUydWtyZ2dWMHJJcDNEbUgxUE10ZG9hTFE?oc=5)<br><sub>UDN・2027-01-02（關鍵字：歷史建築 火警）<br>官方開放資料通常晚幾週才更新；若確定是新指定／登錄，可先記下，等開放資料出現後一併新增。</sub> | 2027-01-02 | — |
-| 參考・新 |  | [可能有新的指定或登錄：竹市校園文資再添新成員　新竹國小禮堂及星花水池登錄為歷史建築](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iSmt3UExxOG02ZE1Ma1lkY0NfUjlWVENqTVhlUEVKVk5zX0ZwRGl6SnN6b1dnUUJ3VzBzOTV1MHhSaWhjR1pWVzBtSWtVTzNp0gFWQVVfeXFMT08tWGJreGNZMlZhdUJJcWkwaWxCVzFpY2JsVjAtcDVFZ1YtZEJwZTd4OG9kMjNhTTJ4bGllMmNyV0ZPc1U0S0kybGxTam1jdmc2YXhmZ2c?oc=5)<br><sub>UDN・2027-01-02（關鍵字：歷史建築 火警）<br>官方開放資料通常晚幾週才更新；若確定是新指定／登錄，可先記下，等開放資料出現後一併新增。</sub> | 2027-01-02 | — |
+| 參考 |  | [可能有新的指定或登錄：竹市校園文資再添新成員　新竹國小禮堂及星花水池登錄為歷史建築](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iSmt3UExxOG02ZE1Ma1lkY0NfUjlWVENqTVhlUEVKVk5zX0ZwRGl6SnN6b1dnUUJ3VzBzOTV1MHhSaWhjR1pWVzBtSWtVTzNp0gFWQVVfeXFMT08tWGJreGNZMlZhdUJJcWkwaWxCVzFpY2JsVjAtcDVFZ1YtZEJwZTd4OG9kMjNhTTJ4bGllMmNyV0ZPc1U0S0kybGxTam1jdmc2YXhmZ2c?oc=5)<br><sub>UDN・2027-01-02（關鍵字：歷史建築 火警）<br>官方開放資料通常晚幾週才更新；若確定是新指定／登錄，可先記下，等開放資料出現後一併新增。</sub> | 2027-01-02 | — |
 | 參考 |  | [可能有新的指定或登錄：竹市校園文資再添新成員！新竹國小「禮堂」及「星花水池」登錄為歷史建築 高虹安市長：守護百年教育記憶 打造美感學習場域](https://news.google.com/rss/articles/CBMitgFBVV95cUxQd0VOMTJKeFk5V1k3RHgzazhOYkZBWkl6YUwyY1Z6YTUyMHZzTEFsOXBpOTZQMUlkWXRHUDE4RGtlTzI4S1YzQUVWNnRFV1RLTVVHLWFZM0VaOVlTVGNQSWtuUC1TNF9YNkdVTEl5MFpSN2hyYkptWEpraWI1M0dySk1HenJWVmdqM3EyRHZOYXRSMkVWMXBFNlY1VEgzVDRWNUVXZmtleXc2dFMtS2JxZzBEMzRMUQ?oc=5)<br><sub>新竹市政府全球資訊網・2027-01-02（關鍵字：登錄歷史建築）<br>官方開放資料通常晚幾週才更新；若確定是新指定／登錄，可先記下，等開放資料出現後一併新增。</sub> | 2027-01-02 | — |
 | 參考 |  | [可能有新的指定或登錄：總統賴清德贈匾彰化南瑤宮 盼升格國定古蹟延續百年香火](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGUkZ2ZTU3b2M2ZEdteVVuTWl5a25nd1dyYnJDS1dQSy01UWV6M3JxVF9PdDVzWnJCOW5UNlhzRU11LU9WQmRiTFpsTnlfQzZvQXIwQkR5dw?oc=5)<br><sub>觀傳媒・2026-11-19（關鍵字：升格國定古蹟）<br>官方開放資料通常晚幾週才更新；若確定是新指定／登錄，可先記下，等開放資料出現後一併新增。</sub> | 2026-11-22 | — |
 | 參考 |  | [可能有新的指定或登錄：苗栗「西湖天福宮」登錄歷史建築 百年細節美到驚豔](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tSnFJdXdZSDFSQ3lNYjRtM0tHcFh5aXdmZ3Z1bzBCRTNDbUlQdUdHaTBsd29xTkpTRTNxRndhajFSaXNkYzlCU3BPY0lEdEtjTUFiZlRuSmFaOWNiOWhNVkRUazfSAWpBVV95cUxNVjk2bEVVclBiVHNRU3ZOektuaW9tRjVDSDQ0VFgzbElmU2VVVnY2UTBmMGhTa1IteDYtSXNVMkY3RTZSUEhhQUtxZWh5enpidE92X0hYbzZpdktBODNaNV9uYTV0c0F2UXF3?oc=5)<br><sub>自由時報・2026-12-22（關鍵字：登錄歷史建築）<br>官方開放資料通常晚幾週才更新；若確定是新指定／登錄，可先記下，等開放資料出現後一併新增。</sub> | 2026-12-28 | — |
@@ -158,7 +140,7 @@
 | 參考 | 新北市 | [新聞提到「三峽宰樞廟」：三峽宰樞廟三朝福醮圓滿 李四川參香祈福 21間友宮齊聚祝賀](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpR0JqUTdHNXBJLXJfQVoxNzl5OWF3WktDTlFELUZlLXhvNWs4UFJBbnZDU3NjcWU3djVxTVVpMXE3cEJMd3BXV3VobWpBTFdnWWk4?oc=5)<br><sub>民眾新聞網・2026-12-30（關鍵字：古蹟 修復 完工）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2027-01-02 | — |
 | 參考 | 新北市 | [新聞提到「淡水福佑宮」：淡水福佑宮250年古蹟重修圓滿 侯友宜、李四川親點起馬炮恭迎媽祖上轎](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NZjY3bUlHbFc2bXZnVWZzZ3BYRkpwV2d6SFRWYU52cFk3Rml6akkyYktxdFBxb3RhTkVCM1dLMHF6SkFBVWxuVE1oY0kxNksw0gFWQVVfeXFMTmQ2SEtYWWdrYzROZ2thZU5SWV9CQUVCeTVTVEl5Zmt0N3pnbnk2b1kyV1VhLXd2N2swLUNvRXhOaXNCMkZfOVpBcFFQTVNDOUNRZTkxamc?oc=5)<br><sub>UDN・2026-12-06（關鍵字：古蹟 拆除）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-07 | — |
 | 參考 | 新北市 | [新聞提到「淡水福佑宮」：淡水福佑宮3年修復完工 全台20多間媽祖廟齊聚會香](https://news.google.com/rss/articles/CBMi3wJBVV95cUxOekV2bU1xVmhEWVRaaW1ybm5ldkpTVVRaWFQ4T1dJWjRLTG1xTE5xUmV1T0dYQkllZlIwVE53ZURCa1hTeXEtMkM4RzhXME8zLTFDNkhRRGNnbXNGNnZmTHFuMDdnSzNMQV9aY0dSSS1tTW9Dc05hX3NUVDNpVy0wVzBySk44QzlEUFdmZ2FIZVNSem9MblpMN0pGRGFFdENEb0xGcHA0bml5VXk5TV9PQ0dBaF8tVHo2aV9fa3YxNlAyNjM3R2txZFpNb0ZkYzlrSTVaRm91SXZiRUNqSUk3cW82T3VjakNLWHlQRmxlTUJ1eGN3MUt6MnNKV3Q5UllKV19Xd1RFeUFDX2NBY1gzU1FjNWM5SWFGLUxuQXRYS3pqSWRTNlNybG9oaHNKSGtvN1hTcHpYTk5tSHUxaUVHblM2bmIzMl9kUzg4MVFTVnc2cm5NRkVoTDJ6ZGxwaTQ?oc=5)<br><sub>報新聞 Mega News・2026-12-06（關鍵字：古蹟 修復 完工）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-07 | — |
-| 參考・新 | 新北市 | [新聞提到「淡水福佑宮」：淡水福佑宮巡香遶境　侯友宜贈匾「福佑四方」祈平安](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Xb29ORHA5dGJzTmtWOUtzT2dBeTZPcVRtVHladE5IQmdGb0RiZjEyTGM3dGY3dkNnek9RajMyTUh3QWhqZ2hkWUlLaGI5Z2RnbDhzbkJON0Y3Z3I1VkHSAUtBVV95cUxPNFZueVQwaTVRallhSXgzY2FFYTAzY1NCSWsxMlg1czBkS2hsODJVc3dzbGtwYjhGSDE2akJxSTFMdll4QUs4T0wyVW8?oc=5)<br><sub>ETtoday新聞雲・2026-12-06（關鍵字：歷史建築 修復 啟用）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2027-01-02 | — |
+| 參考 | 新北市 | [新聞提到「淡水福佑宮」：淡水福佑宮巡香遶境　侯友宜贈匾「福佑四方」祈平安](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Xb29ORHA5dGJzTmtWOUtzT2dBeTZPcVRtVHladE5IQmdGb0RiZjEyTGM3dGY3dkNnek9RajMyTUh3QWhqZ2hkWUlLaGI5Z2RnbDhzbkJON0Y3Z3I1VkHSAUtBVV95cUxPNFZueVQwaTVRallhSXgzY2FFYTAzY1NCSWsxMlg1czBkS2hsODJVc3dzbGtwYjhGSDE2akJxSTFMdll4QUs4T0wyVW8?oc=5)<br><sub>ETtoday新聞雲・2026-12-06（關鍵字：歷史建築 修復 啟用）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2027-01-02 | — |
 | 參考 | 新北市 | [新聞提到「淡水福佑宮」：淡水福佑宮歷時3年整修圓滿落成 侯友宜出席慶成圓滿活動 20多間友宮齊聚祈福](https://news.google.com/rss/articles/CBMi-gJBVV95cUxQQm5iVDJ6N003blpmbVRMVkMxRUp1cDN3UlRYWlBOSDBWSUZfclhZbkM4RmxwTldJczlOZkhKY01PX3Z6QnVGVVZMYUxCZmxLUDR3WFQyV2JKQlRPRDZZNlRmQ1FzdklVMHBJMExHN1A5a1phUHp4ak5oRUtyU3k2azlobDdSVHJWZXFGMVJoOGhwX2FYb245aGJYWWlHSTJ3WURMamVjQVFVb3djM2FEbjhnVmdCRVlJc1JjTWdLYjdzM1NYZktEc0ZSQ1Z2MnhXWm5fenRMUnE3UHBoV3g2MjJ4VkxCbXhSQ1Mwalpnb3k0LXl4X21YaG9iT2R2TDNzQi0xaW5YV0ZPZm03eWlRRVdoc0E2cE1sQmNmaVplajRzTENRSjl1RGJITFg2V2tTeVBrZlZOeXd2ZEx2NGFrYms2U2x0Z1VCcU83NFNsUEhZUGRhb1ZUalFtTHE3VFBvcjRvVTVZT01nal9LWjdDNXlIaW1PZ3ZSZlE?oc=5)<br><sub>LIFE 生活網・2026-12-07（關鍵字：古蹟 修復 完工）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-11 | — |
 | 參考 | 新北市 | [新聞提到「淡水福佑宮」：淡水福佑宮舉辦巡香遶境活動 侯友宜贈匾祈求平安](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UTlhXX1dPSHIxMm1vc3BjTUlONzlSdmMxTzRIclVxcHdycEx4VGVuSUlScHU5cjNTbmJUVFZYM2VFZFp3VXlqX2pGNzdRSlFzYlE?oc=5)<br><sub>蕃新聞・2026-12-06（關鍵字：古蹟 火災）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-07 | — |
 | 參考 | 新北市 | [新聞提到「淡水福佑宮」：百年古蹟風華再現淡水福佑宮完成3年修繕工程舉辦遶境賜福- 生活新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxNR1NSQlFqcFgybExXaFdtZFB1NGZMdkpwRV9qUkVNTGtPdlFXRXo5YnRMRnloOWw2Q25xdXJFMkhsemVOMjZ3S2dGQXdSSG90SE5JelZNY2hhWHRlMDczZjlxOERmUmlMTEdlcnlaX0c4SXowWldac0dzdU9ySGJ4LXUzZmp6RHJGVDd0TDNxdw?oc=5)<br><sub>PChome Online 新聞・2026-12-06（關鍵字：古蹟 修復 完工）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-11 | — |
@@ -195,7 +177,7 @@
 | 參考 | 臺北市 | [新聞提到「北投穀倉」：北投穀倉古蹟修復工程開工 總經費1.4億元預計117年底完工](https://news.google.com/rss/articles/CBMi4wJBVV95cUxQSmM2UDlYYUdxazBEcUp5RXVKN0pJNFZBWWtOMWQ4OHVjTlpQNmlZbGdFY2RvV0hiNjhhN3l5Ymstdmp5SWIwWTY3X1VUaGVZemUtTzBLSTk1UXRVZ0tnQXZ4NkN2di0yUmtqWkpSQ2NjdEZraHNPS0JSSEdteWw1bVZjc2I5WVgzY3pCWDQxRUEyeUN5djAxUDNuWlJTN0VISG9BWG10TklUZWVfRzhMVUp2NmxBZndWekpNTTlwb0FndTVORnRlYUZfc3FwZWFZRWNUTFZzSGFiTUEyeUZ4N2VjWV9MbHRDZ0lIdUxZM2V5SlJBTlhIN05fNzZncVlXN3hiNktmaXdmVkdxSVB6UmpHQkVzYWtxQk1aU2NZN0pYbWNmZUZFUTFBMnp0OEx6ZW1BVnE0R0RxRk5RZVlPQWRHS1JhaEVVY29ZOEpnUXd3M3Z2R1gwX3RldzJtWVZXNnc4?oc=5)<br><sub>報新聞 Mega News・2026-12-18（關鍵字：古蹟 修復 完工）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-19 | — |
 | 參考 | 臺北市 | [新聞提到「北投穀倉」：古蹟北投穀倉 1.4億啟動修復](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iaEdtM2xlQlhLVC1LeEpyR0d1dWxPeUI3T3VVMTlKQ0pUYklsdFNZdFRlOHFmQ0hnTW5yQXNyWXBKX09jUFM4ZThzYmNDWWNDMmlXS3dqUy1hVlXSAWBBVV95cUxPVk9MVl9EZUJtVlQ0N2VaNl9yenJMMkpFTkx3MVR1WEhRbThGQUJyeFd5LUc3SnBhb0ROV24zVFdXaEhrbjE3Vml6RmVaMWdyTk1qS05zTDlKR0V1WWx6TDU?oc=5)<br><sub>自由時報・2026-12-19（關鍵字：古蹟 修復 完工）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-28 | — |
 | 參考 | 臺北市 | [新聞提到「北投穀倉」：台北北投穀倉12月17日開工修復 總經費1.4億元預計117年底完工](https://news.google.com/rss/articles/CBMixAJBVV95cUxQcmlXM2FnN2VLNmhzNnBiaWRIRGxRYzFKRjdScU1XMnZDUnRBWG1kUW1lMXNnM1hIVHNCVzNTR2twQ01LVmtWQmd3ZS1aLTBkV0NTOHk0N2ZMV2tZOFR6WDlGUGd0TG5VOEFLa3J3SEdXOUpZTEVweno2SlAwMEdBZlYwdFQ2dFM2Y3hpYmlNZUhqYU1KY3V4VWxZOGp0bjJDTjRDRDdUS05HUzVHSVFSQ0M4clhnYS02cHFTS3V4VDdWajNGLTZ1d0RWTzZNcDNscnpMbEVLRmRvVDZKV0FfTFJJWVZPTkhkeTcyYkRNMjd2dzBLemx3U200eWdtRURwZHhXSWtLdFI4ajJoY2FpSDAwMXprLXhUYUxpTXRQelZrbEhqcFRjdXVVY3BrUWg1eVd6NTQ0Y1k4eGZBRktDUm5MRlY?oc=5)<br><sub>LIFE 生活網・2026-12-18（關鍵字：歷史建築 拆除）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-19 | — |
-| 參考・新 | 臺北市 | [新聞提到「四四南村」：吳興街99巷壓花瀝青鋪面完工 鄰四四南村可遠眺台北101](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wTTdCTW91LWZJd3M3YUItN2ZJeDdrakplODFtNFpwWkl1djgwN1dkZEh2blBUMVBta1dpdkU0RmdZdEYyalIyQnc2SW1XMkhnbWc?oc=5)<br><sub>蕃新聞・2026-12-18（關鍵字：古蹟 修復 完工）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2027-01-02 | — |
+| 參考 | 臺北市 | [新聞提到「四四南村」：吳興街99巷壓花瀝青鋪面完工 鄰四四南村可遠眺台北101](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wTTdCTW91LWZJd3M3YUItN2ZJeDdrakplODFtNFpwWkl1djgwN1dkZEh2blBUMVBta1dpdkU0RmdZdEYyalIyQnc2SW1XMkhnbWc?oc=5)<br><sub>蕃新聞・2026-12-18（關鍵字：古蹟 修復 完工）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2027-01-02 | — |
 | 參考 | 臺北市 | [新聞提到「國父紀念館」：北捷國父紀念館、市政府站閘門檔全拆除改紅綠燈號指示- 地方](https://news.google.com/rss/articles/CBMibkFVX3lxTE1PN3RtdFdkaTZvV1U1Q1ltZzg1RFdEQjVJN1QyZWZSUGVudHBZVXFvTHBiekhIUW5ON2Z1R01oangyTUQ1U0UwYVBmX3FkTDF2b2hIa05GSkZ2VjdjVUJBZzV0cFJnZ04zWHRPel9n?oc=5)<br><sub>華視新聞網・2026-12-10（關鍵字：歷史建築 拆除）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-14 | — |
 | 參考 | 臺北市 | [新聞提到「美援宿舍群（松江路85巷4號）」：歷時2年4個月修復 長安東路美援宿舍群再現歷史風華 ｜ 產業動態 ｜ 財經](https://news.google.com/rss/articles/CBMiTEFVX3lxTE15NzNETEd3dkZHTWU1VUpaLWQxcTlpbGJLSjZmZHlELTlVdGdpQlhJX044bDJpZ3RUQ3dQMEVKdENOb1FocVI1dV9Wc1A?oc=5)<br><sub>NOWnews今日新聞・2026-12-30（關鍵字：登錄歷史建築）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2027-01-02 | — |
 | 參考 | 臺北市 | [新聞提到「臺灣大學醫學院舊藥學館」：臺大舊藥學館——老屋搬家之後｜林崇傑 - 方格子](https://news.google.com/rss/articles/CBMiXkFVX3lxTE13SWJUU0NwbVZmRWRySG9xZDdYYXQwdm1HYnhDb2dPdEZCQUMxRldRT0dvM1ZRMVFpQWlVbGNGRXBQUG9YVjY0dG5iNVlVVExWR1p5aXhzNlZvRG5BN0HSAWNBVV95cUxQQkV1MC03NjRuMDEtcU5uNXotRUptRVcyWmJQelFhVnV0U3hNaVhzcXdLdmVvU0I2NWl5TEI2TG1DZmVhZ0JMUzE5Q1RiaGZ1SnNpbC1TWmJmeVd2V3BfWVFJNDA?oc=5)<br><sub>vocus.cc・2026-12-13（關鍵字：歷史建築 拆除）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-28 | — |
@@ -231,14 +213,6 @@
 | 參考 | 雲林縣 | [新聞提到「虎尾糖廠鐵橋」：雲林縣定古蹟虎尾糖廠鐵橋開工修復串聯虎尾文化廊帶再現風華- 社會新聞](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMi1hTVRuQTBvZEw4WElTTzRoZ2JsdmZmQWVHN2E2VTU5am80NEllclFhMmF2VXc0WF93d0hkLU9uSFgxWDVlQWJBYTlEaHl6akJJZ1VBN1RCY3JTYkRnOHRqYVpoOFh4YjZ1MlpkVHgwRG9ZeXFxM1ZqTjVWX3BfczJHLWNsbGVSWWppYWIzTQ?oc=5)<br><sub>PChome Online 新聞・2026-12-04（關鍵字：古蹟 修復 完工）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-07 | — |
 | 參考 | 雲林縣 | [新聞提到「虎尾糖廠鐵橋」：雲林虎尾糖廠鐵橋啟動修復 英、日鋼構建材印記見證歷史！](https://news.google.com/rss/articles/CBMia0FVX3lxTFAwejVpYlBXcDk3a3V5U3pKeV9FT0JmT0ZveDdfREQ4T2d5LS1yQ2ZkNWludTVOYnlBVjAySTNjUjd6b0hvOVBBcEwxNHRfdXdlWmdpZ0tETW5BbkRUeGRrdEN3aEhyNzBsLTE0?oc=5)<br><sub>台灣華報・2026-12-04（關鍵字：歷史建築 修復 啟用）<br>請看內容是否影響網站介紹：災損、修復完工、重新開放、升格、範圍變更等。</sub> | 2026-12-11 | — |
 
-## 已解決（9）
+## 已解決（1）
 
-- 「董允耀洋樓」的開放時間與官方資料不同
-- 官方開放資料已經沒有「四四南村」
-- 官方有「Tarna’uwan知本納骨塔」，網站還沒有收錄
-- 官方有無形文資「台北雙連社神將陣頭」，網站還沒有收錄
-- 官方頁連結的案號在開放資料裡找不到
-- 連結本次未能確認：www.ysnp.gov.tw/Trail/Status
-- 連結本次未能確認：www.ysnp.gov.tw/StaticPage/AncientRoad1
-- 對方擋自動檢查，需人工確認：recreation.forest.gov.tw/Trail/
-- 「七海寓所（蔣經國故居）」有新的官方公告（變更/修正）
+- 入口頁寫 臺北市 有 30 項無形文化資產，實際是 31

@@ -177,13 +177,13 @@
  {
   "date": "2027-01-02",
   "level": "weekly",
-  "total": 128,
+  "total": 127,
   "high": 0,
   "medium": 2,
-  "low": 1,
+  "low": 0,
   "info": 125,
-  "new": 8,
-  "resolved": 9,
+  "new": 0,
+  "resolved": 1,
   "overdue": 0,
   "run": "last"
  }

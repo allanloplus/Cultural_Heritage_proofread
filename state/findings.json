@@ -191,21 +191,6 @@
 "group": "official",
 "first": "2026-11-22"
 },
-"7ebdce13ffaa": {
-"key": "7ebdce13ffaa",
-"dsha": "a58d9e78",
-"check": "INT-COUNT",
-"sev": "low",
-"site": "ch1",
-"city": "taipei-city",
-"item": "",
-"name": "",
-"title": "入口頁寫 臺北市 有 30 項無形文化資產，實際是 31",
-"detail": "請更新 assets/js/cities.js 的 desc（README 的數字也一併檢查）。",
-"url": "",
-"group": "integrity",
-"first": "2027-01-02"
-},
 "2f8502c4e733": {
 "key": "2f8502c4e733",
 "dsha": "917d104a",
@@ -251,21 +236,6 @@
 "group": "links",
 "first": "2026-12-11"
 },
-"5c2e6ecef3e3": {
-"key": "5c2e6ecef3e3",
-"dsha": "5918a40c",
-"check": "LNK-BROKEN",
-"sev": "medium",
-"site": "ascent",
-"city": "",
-"item": "",
-"name": "",
-"title": "連結連續 5 次連不上：gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=BASIN&filetyp…",
-"detail": "最近一次：ConnectionResetError: [Errno 104] Connection reset by peer。可能是對方擋掉自動檢查，請用瀏覽器打開確認。\n出現在：README.md",
-"url": "https://gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=BASIN&filetype=SHP",
-"group": "links",
-"first": "2026-12-21"
-},
 "ff9a5d11497e": {
 "key": "ff9a5d11497e",
 "dsha": "5918a40c",
@@ -278,6 +248,21 @@
 "title": "連結連續 5 次連不上：gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=RIVERLIN&file…",
 "detail": "最近一次：ConnectionResetError: [Errno 104] Connection reset by peer。可能是對方擋掉自動檢查，請用瀏覽器打開確認。\n出現在：README.md",
 "url": "https://gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=RIVERLIN&filetype=SHP",
+"group": "links",
+"first": "2026-12-21"
+},
+"5c2e6ecef3e3": {
+"key": "5c2e6ecef3e3",
+"dsha": "5918a40c",
+"check": "LNK-BROKEN",
+"sev": "medium",
+"site": "ascent",
+"city": "",
+"item": "",
+"name": "",
+"title": "連結連續 5 次連不上：gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=BASIN&filetyp…",
+"detail": "最近一次：ConnectionResetError: [Errno 104] Connection reset by peer。可能是對方擋掉自動檢查，請用瀏覽器打開確認。\n出現在：README.md",
+"url": "https://gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=BASIN&filetype=SHP",
 "group": "links",
 "first": "2026-12-21"
 },
@@ -2546,6 +2531,22 @@
 }
 },
 "resolved": [
+{
+"key": "7ebdce13ffaa",
+"dsha": "a58d9e78",
+"check": "INT-COUNT",
+"sev": "low",
+"site": "ch1",
+"city": "taipei-city",
+"item": "",
+"name": "",
+"title": "入口頁寫 臺北市 有 30 項無形文化資產，實際是 31",
+"detail": "請更新 assets/js/cities.js 的 desc（README 的數字也一併檢查）。",
+"url": "",
+"group": "integrity",
+"first": "2027-01-02",
+"resolved": "2027-01-02"
+},
 {
 "key": "08e91dffcbfc",
 "dsha": "f06a0ce3",
@@ -7393,22 +7394,6 @@
 "title": "官方頁連結的案號在開放資料裡找不到",
 "detail": "案號 19831228000014。國家文化資產網是單頁應用，連結打開不會顯示錯誤，但內容會是空的。\n出現在：penghu-county/data/eras.json：sources.url；penghu-county/data/sites-official.json：url",
 "url": "https://nchdb.boch.gov.tw/assets/advanceSearch/monument/19831228000014",
-"group": "links",
-"first": "2026-12-14",
-"resolved": "2026-12-19"
-},
-{
-"key": "cbc9727b6330",
-"dsha": "47f87e49",
-"check": "LNK-BROKEN",
-"sev": "high",
-"site": "ch1",
-"city": "penghu-county",
-"item": "",
-"name": "",
-"title": "官方頁連結的案號在開放資料裡找不到",
-"detail": "案號 19850819000086。國家文化資產網是單頁應用，連結打開不會顯示錯誤，但內容會是空的。\n出現在：penghu-county/data/eras.json：sources.url；penghu-county/data/sites-official.json：url",
-"url": "https://nchdb.boch.gov.tw/assets/advanceSearch/monument/19850819000086",
 "group": "links",
 "first": "2026-12-14",
 "resolved": "2026-12-19"

@@ -10,8 +10,8 @@
 "news",
 "system"
 ],
-"generated": "2027-01-02T10:36:13Z",
-"seconds": 354,
+"generated": "2027-01-02T10:45:37Z",
+"seconds": 371,
 "sla": {
 "high": 7,
 "medium": 30,
@@ -26,13 +26,13 @@
 }
 },
 "summary": {
-"total": 128,
+"total": 127,
 "high": 0,
 "medium": 2,
-"low": 1,
+"low": 0,
 "info": 125,
-"new": 8,
-"resolved": 9,
+"new": 0,
+"resolved": 1,
 "overdue": 0,
 "accepted": 24,
 "firstRun": false,
@@ -43,7 +43,7 @@
 "role": "core",
 "high": 0,
 "medium": 0,
-"low": 1,
+"low": 0,
 "info": 36,
 "status": "good"
 },
@@ -337,7 +337,7 @@
 "ich": 31,
 "high": 0,
 "medium": 0,
-"low": 1,
+"low": 0,
 "info": 14
 },
 "taoyuan-city": {
@@ -358,9 +358,7 @@
 "medium": 2,
 "info": 2
 },
-"integrity": {
-"low": 1
-},
+"integrity": {},
 "live": {},
 "news": {
 "info": 123
@@ -494,8 +492,8 @@
 "news": {
 "enabled": true,
 "queries": 16,
-"articles": 232,
-"matched": 47
+"articles": 231,
+"matched": 46
 }
 },
 "dialogue": [
@@ -512,7 +510,7 @@
 {
 "who": "R",
 "mood": "explain",
-"text": "看過了。要處理的有 3 項：優先度高的 0 項、中的 2 項、低的 1 項，另外有 125 則參考線索。"
+"text": "看過了。要處理的有 2 項：優先度高的 0 項、中的 2 項、低的 0 項，另外有 125 則參考線索。"
 },
 {
 "who": "A",
@@ -537,7 +535,7 @@
 {
 "who": "R",
 "mood": "laugh",
-"text": "好消息！上次的問題有 9 項已經解決了。"
+"text": "好消息！上次的問題有 1 項已經解決了。"
 },
 {
 "who": "R",
@@ -958,27 +956,6 @@
 "overdue": false
 },
 {
-"key": "7ebdce13ffaa",
-"dsha": "a58d9e78",
-"check": "INT-COUNT",
-"sev": "low",
-"site": "ch1",
-"city": "taipei-city",
-"item": "",
-"name": "",
-"title": "入口頁寫 臺北市 有 30 項無形文化資產，實際是 31",
-"detail": "請更新 assets/js/cities.js 的 desc（README 的數字也一併檢查）。",
-"url": "",
-"group": "integrity",
-"label": "入口頁數量與實際不符",
-"first": "2027-01-02",
-"age": 0,
-"isNew": true,
-"carried": false,
-"due": "2027-04-02",
-"overdue": false
-},
-{
 "key": "7bee3ab7eb69",
 "dsha": "61c57971",
 "check": "LNK-UNSURE",
@@ -1038,7 +1015,7 @@
 "label": "可能有新的指定或登錄",
 "first": "2027-01-02",
 "age": 0,
-"isNew": true,
+"isNew": false,
 "carried": false,
 "due": "",
 "overdue": false
@@ -1084,7 +1061,7 @@
 "label": "可能有新的指定或登錄",
 "first": "2027-01-02",
 "age": 0,
-"isNew": true,
+"isNew": false,
 "carried": false,
 "due": "",
 "overdue": false
@@ -1107,7 +1084,7 @@
 "label": "可能有新的指定或登錄",
 "first": "2027-01-02",
 "age": 0,
-"isNew": true,
+"isNew": false,
 "carried": false,
 "due": "",
 "overdue": false
@@ -1130,7 +1107,7 @@
 "label": "可能有新的指定或登錄",
 "first": "2027-01-02",
 "age": 0,
-"isNew": true,
+"isNew": false,
 "carried": false,
 "due": "",
 "overdue": false
@@ -1176,7 +1153,7 @@
 "label": "可能有新的指定或登錄",
 "first": "2027-01-02",
 "age": 0,
-"isNew": true,
+"isNew": false,
 "carried": false,
 "due": "",
 "overdue": false
@@ -2207,7 +2184,7 @@
 "label": "新聞提到網站收錄的文資",
 "first": "2027-01-02",
 "age": 0,
-"isNew": true,
+"isNew": false,
 "carried": false,
 "due": "",
 "overdue": false
@@ -3058,7 +3035,7 @@
 "label": "新聞提到網站收錄的文資",
 "first": "2027-01-02",
 "age": 0,
-"isNew": true,
+"isNew": false,
 "carried": false,
 "due": "",
 "overdue": false
@@ -4496,149 +4473,19 @@
 ],
 "resolved": [
 {
-"key": "08e91dffcbfc",
-"dsha": "f06a0ce3",
-"check": "OFF-FIELD",
-"sev": "medium",
+"key": "7ebdce13ffaa",
+"dsha": "a58d9e78",
+"check": "INT-COUNT",
+"sev": "low",
 "site": "ch1",
-"city": "kinmen-county",
-"item": "jincheng-dongyunyaoyanglou",
-"name": "董允耀洋樓",
-"title": "「董允耀洋樓」的開放時間與官方資料不同",
-"detail": "網站：國立臺南生活美學館藝術家進駐董允耀洋樓展示創作，於114年6月3日-6月28日舉辦「互相效力的島嶼故事」第一場展覽期間洋樓開放參觀。第二場《荏苒之島》藝術創作展覽，於114年9月28日起至10月28日(每週三至週日上午10時至下午16時)於董允耀洋樓展出。\n官方：國立臺南生活美學館藝術家進駐董允耀洋樓展示創作，於114年6月3日-6月28日舉辦「互相效力的島嶼故事」第一場展覽期間洋樓開放參觀。第二場《荏苒之島》藝術創作展覽，於114年9月28日起至10月28日(每週三至週日上午10時至下午16時)於董允耀洋樓展出。\n每週一休館，參觀時間:上午9點-中午12點、下午1點30分-下午5點。",
-"url": "https://nchdb.boch.gov.tw/assets/advanceSearch/monument/20150211000005",
-"field": "開放時間",
-"group": "official",
-"first": "2027-01-02",
-"resolved": "2027-01-02"
-},
-{
-"key": "2d7143915b46",
-"dsha": "9675ede7",
-"check": "OFF-GONE",
-"sev": "high",
-"site": "ch2",
 "city": "taipei-city",
-"item": "xinyi-sisinancun",
-"name": "四四南村",
-"title": "官方開放資料已經沒有「四四南村」",
-"detail": "文資局開放資料找不到案號 20031223000001。可能已廢止、撤銷，或併入其他案件。請到國家文化資產網確認後，決定是否下架或加註。",
-"url": "https://nchdb.boch.gov.tw/assets/advanceSearch/historicalBuilding/20031223000001",
-"group": "official",
-"first": "2026-12-28",
-"resolved": "2027-01-02"
-},
-{
-"key": "12a164004050",
-"dsha": "5a090cc2",
-"check": "OFF-NEW",
-"sev": "high",
-"site": "ch1",
-"city": "taitung-county",
-"item": "20261218000002",
-"name": "Tarna’uwan知本納骨塔",
-"title": "官方有「Tarna’uwan知本納骨塔」，網站還沒有收錄",
-"detail": "類別：歷史建築｜登錄縣市：臺東縣｜案號：20261218000002\n公告：2026-12-17 指定/登錄 府文資字第1150283250號",
-"url": "https://nchdb.boch.gov.tw/assets/advanceSearch/historicalBuilding/20261218000002",
-"group": "official",
-"first": "2026-12-28",
-"resolved": "2027-01-02"
-},
-{
-"key": "371fa9882c94",
-"dsha": "f97b92fc",
-"check": "ICH-NEW",
-"sev": "medium",
-"site": "ch2",
-"city": "taipei-city",
-"item": "20261228000001",
-"name": "台北雙連社神將陣頭",
-"title": "官方有無形文資「台北雙連社神將陣頭」，網站還沒有收錄",
-"detail": "類別：民俗｜主管機關：臺北市政府｜案號：20261228000001\n公告：2026-12-24 指定/登錄 北市文化藝術字第11530470822號",
-"url": "https://nchdb.boch.gov.tw/assets/advanceSearch/folklore/20261228000001",
-"group": "official",
-"first": "2027-01-02",
-"resolved": "2027-01-02"
-},
-{
-"key": "3948f9b10b21",
-"dsha": "3c2e4af7",
-"check": "LNK-BROKEN",
-"sev": "high",
-"site": "ch2",
-"city": "taipei-city",
-"item": "xinyi-sisinancun",
-"name": "四四南村",
-"title": "官方頁連結的案號在開放資料裡找不到",
-"detail": "案號 20031223000001。國家文化資產網是單頁應用，連結打開不會顯示錯誤，但內容會是空的。\n出現在：taipei-city/data/sites-official.json：url",
-"url": "https://nchdb.boch.gov.tw/assets/advanceSearch/historicalBuilding/20031223000001",
-"group": "links",
-"first": "2026-12-28",
-"resolved": "2027-01-02"
-},
-{
-"key": "78031d20945d",
-"dsha": "8f5b1f36",
-"check": "LNK-UNSURE",
-"sev": "info",
-"site": "ascent",
-"city": "",
 "item": "",
 "name": "",
-"title": "連結本次未能確認：www.ysnp.gov.tw/Trail/Status",
-"detail": "ConnectionResetError: [Errno 104] Connection reset by peer。可能只是對方暫時忙碌；連續 3 次才會列為失效。\n出現在：data/trails.json",
-"url": "https://www.ysnp.gov.tw/Trail/Status",
-"group": "links",
+"title": "入口頁寫 臺北市 有 30 項無形文化資產，實際是 31",
+"detail": "請更新 assets/js/cities.js 的 desc（README 的數字也一併檢查）。",
+"url": "",
+"group": "integrity",
 "first": "2027-01-02",
-"resolved": "2027-01-02"
-},
-{
-"key": "5033778f1b88",
-"dsha": "8f5b1f36",
-"check": "LNK-UNSURE",
-"sev": "info",
-"site": "ascent",
-"city": "",
-"item": "",
-"name": "",
-"title": "連結本次未能確認：www.ysnp.gov.tw/StaticPage/AncientRoad1",
-"detail": "ConnectionResetError: [Errno 104] Connection reset by peer。可能只是對方暫時忙碌；連續 3 次才會列為失效。\n出現在：data/trails.json",
-"url": "https://www.ysnp.gov.tw/StaticPage/AncientRoad1",
-"group": "links",
-"first": "2027-01-02",
-"resolved": "2027-01-02"
-},
-{
-"key": "21cca0065e2d",
-"dsha": "207a2d70",
-"check": "LNK-UNSURE",
-"sev": "info",
-"site": "ascent",
-"city": "",
-"item": "",
-"name": "",
-"title": "對方擋自動檢查，需人工確認：recreation.forest.gov.tw/Trail/",
-"detail": "HTTP 403。這類回應代表網站拒絕自動程式，不代表網頁不存在；請偶爾用瀏覽器打開確認。\n出現在：data/trails.json",
-"url": "https://recreation.forest.gov.tw/Trail/",
-"group": "links",
-"first": "2027-01-02",
-"resolved": "2027-01-02"
-},
-{
-"key": "ed9419ad69fd",
-"dsha": "c0dd222c",
-"check": "OFF-ANN",
-"sev": "medium",
-"site": "ch2",
-"city": "taipei-city",
-"item": "zhongshan-qihaiyusuo",
-"name": "七海寓所（蔣經國故居）",
-"title": "「七海寓所（蔣經國故居）」有新的官方公告（變更/修正）",
-"detail": "公告：2019-12-09 變更/修正 北市文化文資字第10830418031號\n請到國家文化資產網看公告內容（範圍變更、名稱修正、保存者異動、廢止等），再決定網站介紹是否要改。",
-"url": "https://nchdb.boch.gov.tw/assets/advanceSearch/monument/20191221000001",
-"detected": "2026-12-19",
-"group": "official",
-"first": "2026-12-19",
 "resolved": "2027-01-02"
 }
 ]
